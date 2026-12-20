@@ -21,7 +21,7 @@ stored logs the original locations are replaced by `<SCP_ROOT>` and `<TMPDIR>`.
 | `matched/` | Build and run scripts for the CODM* solvers on the same machine, their analysis, and the 50- and 100-robot benchmark instances (`data/`) |
 | `protocols/` | The test rules, written before each test was run |
 | `out/` | Raw result rows (`*.jsonl`), run logs, validator output and analysis output |
-| `figures/` | Per-instance figure data and the plot sources built from it |
+| `figures/` | The six figures of the paper as PDF files, and the per-instance data behind Figures 3 to 6 |
 | `third_party/codm_star/` | Unchanged copy of the CODM* code at commit `ba95b9457a38c2ad7cfa1d65e79c769bbbe19ea0` (MIT licence, see its `LICENSE`) |
 
 The stored plans (about 240 MB) are not in this repository. They are archived at
@@ -81,8 +81,13 @@ python3 matched/analyze_matched.py out         | cmp - out/matched_analysis.txt
 python3 matched/analyze_matched100.py out      | cmp - out/matched100_analysis.txt
 python3 shorten/analyze_robust.py out          | cmp - out/robust_analysis.txt
 python3 shorten/analyze_shorten.py out/shorten_results.jsonl out/shorten_results_rerun.jsonl | cmp - out/shorten_analysis.txt
-python3 shorten/figure_data.py out figures && python3 shorten/figure_tex.py figures
+python3 shorten/figure_data.py out figures
 ```
+
+The last command rewrites `figures/figure_data.json` and `figures/figure_summary.txt`.
+The plots of Figures 3 to 6 are drawn from that data: `python3 shorten/figure_tex.py figures`
+writes `figures/figure_shares.txt` and one LaTeX (pgfplots) source per plot, from which
+the PDF files were compiled.
 
 Where each result of the paper comes from:
 
@@ -93,7 +98,7 @@ Where each result of the paper comes from:
 | Ratio to the lower bound, 50 and 150 robots, seeds, 60 s against 600 s | `out/revive_analysis.txt` |
 | Ratio to the lower bound, 100, 200 and 300 robots | `out/fast_analysis.txt` |
 | Earlier windows-only version | `out/shorten_analysis.txt`, `out/robust_analysis.txt` |
-| Figures 3 to 6 | `figures/figure_data.json`, `figures/figure_summary.txt`, `figures/figure_shares.txt` |
+| Figures 3 to 6 | `figures/fig3_pairs.pdf` to `figures/fig6_shares.pdf`; data in `figures/figure_data.json`, `figures/figure_summary.txt`, `figures/figure_shares.txt` |
 | Settings of SCP, fixed before the tests | `out/fast_freeze.txt` |
 
 ## Run the tests again
