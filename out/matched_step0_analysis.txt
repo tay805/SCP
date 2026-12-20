@@ -1,0 +1,23 @@
+=== Step 0: our -O2 build (cap 120 s CPU) vs public log, per map and solver, instances 0-9 ===
+columns: success agree | both solved | longest_path equal among both solved | ours shorter / longer | ours solved only / log solved only | our CPU median
+offices_range1              CODM        n 10 | success agree  7 | both  7 | equal  0 | shorter  5 longer  2 | ours-only 0 log-only 3 | cpu median 11.2
+offices_range1              CODM-BIDIR  n 10 | success agree  9 | both  9 | equal  0 | shorter  5 longer  4 | ours-only 0 log-only 1 | cpu median 14.5
+offices_range1              CODM-OPT    n 10 | success agree 10 | both 10 | equal  0 | shorter  3 longer  7 | ours-only 0 log-only 0 | cpu median 27.6
+parallel_range4             CODM        n 10 | success agree  9 | both  9 | equal  0 | shorter  4 longer  5 | ours-only 0 log-only 1 | cpu median 29.7
+parallel_range4             CODM-BIDIR  n 10 | success agree 10 | both  9 | equal  0 | shorter  5 longer  4 | ours-only 0 log-only 0 | cpu median 30.3
+parallel_range4             CODM-OPT    n 10 | success agree  9 | both  9 | equal  0 | shorter  4 longer  5 | ours-only 1 log-only 0 | cpu median 29.6
+pyramid_range3_3d           CODM        n 10 | success agree 10 | both 10 | equal  0 | shorter  5 longer  5 | ours-only 0 log-only 0 | cpu median 28.2
+pyramid_range3_3d           CODM-BIDIR  n 10 | success agree  7 | both  7 | equal  0 | shorter  2 longer  5 | ours-only 2 log-only 1 | cpu median 28.5
+pyramid_range3_3d           CODM-OPT    n 10 | success agree  9 | both  8 | equal  0 | shorter  3 longer  5 | ours-only 1 log-only 0 | cpu median 30.8
+small_obstacles_range3_3d   CODM        n 10 | success agree  6 | both  4 | equal  0 | shorter  0 longer  4 | ours-only 1 log-only 3 | cpu median 120.1
+small_obstacles_range3_3d   CODM-BIDIR  n 10 | success agree  6 | both  3 | equal  0 | shorter  0 longer  3 | ours-only 0 log-only 4 | cpu median 120.1
+small_obstacles_range3_3d   CODM-OPT    n 10 | success agree  6 | both  2 | equal  0 | shorter  1 longer  1 | ours-only 1 log-only 3 | cpu median 120.1
+
+TOTAL: runs 120, success agree 98, both solved 87, longest_path equal 0 (0/87), ours shorter 37, longer 50, ours-only 6, log-only 16
+Stop rule: if plan lengths differ on most instances (equal < half of both-solved), stop and report before the main run -> LENGTHS DIFFER ON MOST
+
+=== Build agreement (no rule) ===
+default (-Og -g, unpatched) vs -O2 patched: paired runs 120, success agree 119, both solved 93, longest_path equal 92
+-O2 unpatched vs -O2 patched (instances 0-2): paired runs 36, success agree 35, both solved 28, longest_path equal 28
+
+Status counts per tag: {'step0_O2': {'cpu_cap': 24, 'crash': 3, 'solved': 93}, 'step0_default': {'cpu_cap': 23, 'crash': 3, 'solved': 94}, 'step0_O2orig': {'cpu_cap': 7, 'crash': 1, 'solved': 28}}

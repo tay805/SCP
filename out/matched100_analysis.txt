@@ -1,0 +1,48 @@
+Label: their solvers, commit ba95b94, built (-O2, output-only main.cpp patch) and run on our machine (arm64 macOS, at most 4 at a time).
+Standing limit: their solvers here do not reproduce their public logs (MATCHED Step 0: 0/87 equal lengths; glibc-rand build 0/94).
+runs 240 (expected 240), duplicates 0, status {'solved': 134, 'crash': 12, 'cpu_cap': 94}
+missing runs: []
+solved but not validated: []
+invalid plans (count as no plan): []
+crashes (count as no plan): [('offices_range1', 1, 'CODM', -11, 451.49), ('offices_range1', 4, 'CODM', -11, 508.42), ('offices_range1', 4, 'CODM-OPT', -11, 5.58), ('offices_range1', 5, 'CODM', -11, 301.65), ('offices_range1', 7, 'CODM', -11, 248.27), ('offices_range1', 11, 'CODM-BIDIR', -11, 374.97), ('offices_range1', 11, 'CODM-OPT', -11, 376.12), ('offices_range1', 12, 'CODM', -11, 312.91), ('offices_range1', 15, 'CODM', -11, 507.12), ('offices_range1', 16, 'CODM', -11, 10.76), ('offices_range1', 16, 'CODM-BIDIR', -11, 10.92), ('offices_range1', 16, 'CODM-OPT', -11, 11.26)]
+memory/wall kills (count as no plan): []
+F rows used: 75 from fast_test.jsonl parts ['test']
+
+=== Per map (pairs = both sides have a plan; a map counts with >= 5 pairs) ===
+offices_range1              F plans 20 | theirs plans  8 | pairs  8 | F only [1, 4, 5, 7, 10, 11, 12, 13, 15, 16, 17, 19] | theirs only []
+                            median makespan F 338.5 vs theirs 2654.0 | paired median F/theirs 0.119 | F shorter 8/8 (equal 0) | Wilcoxon exact two-sided p 0.00781 (n nonzero 8)
+                            CPU median: F 600.0 s | their best solver 246.1 s
+                            CODM        valid plans  6 | crash 7 | cap  7 | other 0 | CPU median of solved 306.2 s
+                            CODM-BIDIR  valid plans  6 | crash 2 | cap 12 | other 0 | CPU median of solved 452.0 s
+                            CODM-OPT    valid plans  8 | crash 3 | cap  9 | other 0 | CPU median of solved 287.4 s
+parallel_range4             F plans 15 | theirs plans 18 | pairs 13 | F only [2, 11] | theirs only [4, 6, 13, 15, 17]
+                            median makespan F 72 vs theirs 759 | paired median F/theirs 0.096 | F shorter 13/13 (equal 0) | Wilcoxon exact two-sided p 0.000244 (n nonzero 13)
+                            CPU median: F 600.0 s | their best solver 220.3 s
+                            CODM        valid plans 17 | crash 0 | cap  3 | other 0 | CPU median of solved 207.4 s
+                            CODM-BIDIR  valid plans 13 | crash 0 | cap  7 | other 0 | CPU median of solved 197.7 s
+                            CODM-OPT    valid plans 14 | crash 0 | cap  6 | other 0 | CPU median of solved 230.4 s
+pyramid_range3_3d           F plans 20 | theirs plans 19 | pairs 19 | F only [9] | theirs only []
+                            median makespan F 36 vs theirs 291 | paired median F/theirs 0.130 | F shorter 19/19 (equal 0) | Wilcoxon exact two-sided p 3.81e-06 (n nonzero 19)
+                            CPU median: F 600.0 s | their best solver 135.9 s
+                            CODM        valid plans 19 | crash 0 | cap  1 | other 0 | CPU median of solved 159.3 s
+                            CODM-BIDIR  valid plans 17 | crash 0 | cap  3 | other 0 | CPU median of solved 160.5 s
+                            CODM-OPT    valid plans 18 | crash 0 | cap  2 | other 0 | CPU median of solved 133.9 s
+small_obstacles_range3_3d   F plans 20 | theirs plans  7 | pairs  7 | F only [0, 2, 4, 7, 8, 9, 10, 11, 12, 13, 15, 17, 19] | theirs only []
+                            median makespan F 58 vs theirs 332 | paired median F/theirs 0.228 | F shorter 7/7 (equal 0) | Wilcoxon exact two-sided p 0.0156 (n nonzero 7)
+                            CPU median: F 2.8 s | their best solver 357.6 s
+                            CODM        valid plans  6 | crash 0 | cap 14 | other 0 | CPU median of solved 376.2 s
+                            CODM-BIDIR  valid plans  6 | crash 0 | cap 14 | other 0 | CPU median of solved 378.9 s
+                            CODM-OPT    valid plans  4 | crash 0 | cap 16 | other 0 | CPU median of solved 337.7 s
+
+=== Rules (MATCHED100_PROTOCOL.md) ===
+offices_range1: pairs 8 -> counts; paired median 0.119 -> <= 0.50
+parallel_range4: pairs 13 -> counts; paired median 0.096 -> <= 0.50
+pyramid_range3_3d: pairs 19 -> counts; paired median 0.130 -> <= 0.50
+small_obstacles_range3_3d: pairs 7 -> counts; paired median 0.228 -> <= 0.50
+VERDICT: CONFIRMED-100 (4 maps count; <= 0.50 on 4; needed 3)
+
+=== Report only: F against min(theirs here, public log) ===
+offices_range1              public logs with a plan 1/20 | pairs  9 | paired median F/min 0.123 | F shorter 9/9 | Wilcoxon p 0.00391 | best source {'here': 8, 'public log': 1}
+parallel_range4             public logs with a plan 8/20 | pairs 13 | paired median F/min 0.167 | F shorter 13/13 | Wilcoxon p 0.000244 | best source {'here': 7, 'public log': 6}
+pyramid_range3_3d           public logs with a plan 15/20 | pairs 19 | paired median F/min 0.180 | F shorter 19/19 | Wilcoxon p 3.81e-06 | best source {'here': 11, 'public log': 8}
+small_obstacles_range3_3d   public logs with a plan 1/20 | pairs  7 | paired median F/min 0.238 | F shorter 7/7 | Wilcoxon p 0.0156 | best source {'here': 6, 'public log': 1}

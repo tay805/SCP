@@ -1,0 +1,133 @@
+[S] rows 1362; instance-runs with no program output: []
+[D1] rows 454; instance-runs with no program output: []
+[D2] rows 454; instance-runs with no program output: []
+[L] no-output instance-runs in robust_L.jsonl: [('small_obstacles_range3_3d', 200, 12, 0), ('small_obstacles_range3_3d', 200, 13, 0)]; replaced by 6 rows from robust_L_rerun.jsonl
+[L] rows 626; instance-runs with no program output: []
+D budget (PIBT step calls, at 50 and 100 robots): 290000 | from {'pibt_calls': 291301, 'b2_cpu_s': 60.19, 'rate_calls_per_cpu_s': 4839.690978567869, '60x_rate': 290381.4587140721, 'budget': 290000, 'note': 'measured once, single process (nothing else running), before any D run'}
+
+--- Part S: per map/size: attempted; per arm solved, median makespan, paired median ratio to published (pairs), median ratio to LB, median CPU s; median cut (B1-B2)/B1 ---
+offices_range1              n= 50 seed=0 att=20 | B0: 20 mk   945.0 pub  1.454(20) LB  18.25 cpu    0.5 | B1: 20 mk   835.5 pub  1.261(20) LB  14.75 cpu    0.1 | B2: 20 mk   217.0 pub  0.351(20) LB   4.55 cpu   60.0 | cut 0.742 (n=20)
+parallel_range4             n= 50 seed=0 att=20 | B0: 13 mk  2237.0 pub 11.860(13) LB  43.34 cpu    0.2 | B1: 13 mk   852.0 pub  4.769(13) LB  19.26 cpu    1.9 | B2: 13 mk    61.0 pub  0.266(13) LB   1.17 cpu   60.0 | cut 0.937 (n=13)
+pyramid_range3_3d           n= 50 seed=0 att=20 | B0: 20 mk  1249.5 pub  7.268(20) LB  48.15 cpu    0.2 | B1: 20 mk   574.5 pub  3.049(20) LB  19.58 cpu    0.6 | B2: 20 mk    33.5 pub  0.188(20) LB   1.11 cpu   60.0 | cut 0.942 (n=20)
+small_obstacles_range3_3d   n= 50 seed=0 att=20 | B0: 19 mk  2695.0 pub  6.863(17) LB  47.28 cpu    0.6 | B1: 19 mk   621.0 pub  1.931(17) LB  11.40 cpu    5.8 | B2: 19 mk    62.0 pub  0.163(17) LB   1.06 cpu   60.0 | cut 0.902 (n=19)
+offices_range1              n= 50 seed=1 att=20 | B0: 20 mk  1090.5 pub  1.558(20) LB  19.40 cpu    0.4 | B1: 20 mk   883.0 pub  1.313(20) LB  15.46 cpu    0.2 | B2: 20 mk   256.5 pub  0.406(20) LB   5.14 cpu   60.0 | cut 0.709 (n=20)
+parallel_range4             n= 50 seed=1 att=20 | B0: 13 mk  2696.0 pub 10.688(13) LB  45.52 cpu    0.2 | B1: 13 mk   941.0 pub  4.520(13) LB  21.79 cpu    1.8 | B2: 13 mk    59.0 pub  0.275(13) LB   1.20 cpu   60.0 | cut 0.939 (n=13)
+pyramid_range3_3d           n= 50 seed=1 att=20 | B0: 20 mk  1427.0 pub  7.751(20) LB  50.17 cpu    0.2 | B1: 20 mk   607.5 pub  3.106(20) LB  21.20 cpu    0.8 | B2: 20 mk    33.5 pub  0.185(20) LB   1.12 cpu   60.0 | cut 0.948 (n=20)
+small_obstacles_range3_3d   n= 50 seed=1 att=20 | B0: 19 mk  2573.0 pub  7.552(17) LB  46.62 cpu    0.6 | B1: 19 mk   566.0 pub  1.713(17) LB  10.67 cpu    4.9 | B2: 19 mk    62.0 pub  0.167(17) LB   1.08 cpu   60.0 | cut 0.895 (n=19)
+offices_range1              n= 50 seed=2 att=20 | B0: 20 mk   997.0 pub  1.500(20) LB  16.51 cpu    0.5 | B1: 20 mk   795.5 pub  1.191(20) LB  13.68 cpu    0.1 | B2: 20 mk   214.0 pub  0.358(20) LB   3.76 cpu   60.0 | cut 0.729 (n=20)
+parallel_range4             n= 50 seed=2 att=20 | B0: 13 mk  2452.0 pub 11.053(13) LB  43.34 cpu    0.2 | B1: 13 mk   825.0 pub  4.520(13) LB  19.02 cpu    1.9 | B2: 13 mk    60.0 pub  0.253(13) LB   1.15 cpu   60.0 | cut 0.940 (n=13)
+pyramid_range3_3d           n= 50 seed=2 att=20 | B0: 20 mk  1377.5 pub  7.569(20) LB  47.50 cpu    0.3 | B1: 20 mk   606.0 pub  3.167(20) LB  20.22 cpu    0.7 | B2: 20 mk    33.5 pub  0.183(20) LB   1.14 cpu   60.0 | cut 0.943 (n=20)
+small_obstacles_range3_3d   n= 50 seed=2 att=20 | B0: 19 mk  2527.0 pub  7.347(17) LB  48.46 cpu    0.6 | B1: 19 mk   603.0 pub  1.752(17) LB  11.76 cpu    4.8 | B2: 19 mk    62.0 pub  0.161(17) LB   1.05 cpu   60.0 | cut 0.899 (n=19)
+offices_range1              n=100 seed=0 att=20 | B0: 20 mk  2636.0 pub  1.544( 1) LB  51.85 cpu    1.7 | B1: 20 mk  2284.0 pub  1.318( 1) LB  46.15 cpu    3.8 | B2: 20 mk   781.5 pub  0.547( 1) LB  13.61 cpu   60.2 | cut 0.673 (n=20)
+parallel_range4             n=100 seed=0 att=20 | B0: 15 mk  4716.0 pub 12.703( 7) LB  80.23 cpu    0.6 | B1: 15 mk  2474.0 pub  6.577( 7) LB  40.74 cpu   14.4 | B2: 15 mk    82.0 pub  0.194( 7) LB   1.38 cpu   60.0 | cut 0.967 (n=15)
+pyramid_range3_3d           n=100 seed=0 att=20 | B0: 20 mk  3453.5 pub 14.299(15) LB 105.17 cpu    0.7 | B1: 20 mk  1553.5 pub  6.987(15) LB  48.83 cpu    9.2 | B2: 20 mk    43.5 pub  0.183(15) LB   1.26 cpu   60.0 | cut 0.973 (n=20)
+small_obstacles_range3_3d   n=100 seed=0 att=20 | B0: 20 mk  4399.5 pub 25.004( 1) LB  91.58 cpu    2.1 | B1: 20 mk  1551.0 pub  5.626( 1) LB  31.66 cpu   21.4 | B2: 20 mk    56.0 pub  0.263( 1) LB   1.08 cpu   60.0 | cut 0.962 (n=20)
+offices_range1              n=100 seed=1 att=20 | B0: 20 mk  2760.0 pub  1.455( 1) LB  52.15 cpu    1.4 | B1: 20 mk  2449.0 pub  1.251( 1) LB  45.87 cpu    3.8 | B2: 20 mk   781.5 pub  0.334( 1) LB  15.38 cpu   60.1 | cut 0.675 (n=20)
+parallel_range4             n=100 seed=1 att=20 | B0: 15 mk  4687.0 pub 12.267( 7) LB  77.47 cpu    0.6 | B1: 15 mk  2501.0 pub  6.822( 7) LB  43.09 cpu   13.1 | B2: 15 mk    78.0 pub  0.208( 7) LB   1.48 cpu   60.1 | cut 0.967 (n=15)
+pyramid_range3_3d           n=100 seed=1 att=20 | B0: 20 mk  3708.5 pub 15.644(15) LB 114.11 cpu    0.7 | B1: 20 mk  1548.5 pub  6.819(15) LB  48.38 cpu   10.4 | B2: 20 mk    42.5 pub  0.182(15) LB   1.31 cpu   60.0 | cut 0.971 (n=20)
+small_obstacles_range3_3d   n=100 seed=1 att=20 | B0: 20 mk  4511.0 pub 22.164( 1) LB  94.36 cpu    1.9 | B1: 20 mk  1506.5 pub  5.342( 1) LB  31.05 cpu   21.3 | B2: 20 mk    56.0 pub  0.270( 1) LB   1.04 cpu   60.0 | cut 0.964 (n=20)
+offices_range1              n=100 seed=2 att=20 | B0: 20 mk  2547.0 pub  1.705( 1) LB  50.89 cpu    1.6 | B1: 20 mk  2264.0 pub  1.445( 1) LB  43.48 cpu    3.2 | B2: 20 mk   682.5 pub  0.564( 1) LB  12.12 cpu   60.1 | cut 0.683 (n=20)
+parallel_range4             n=100 seed=2 att=20 | B0: 15 mk  4948.0 pub 13.328( 7) LB  82.91 cpu    0.5 | B1: 15 mk  2528.0 pub  7.047( 7) LB  42.79 cpu   15.0 | B2: 15 mk    82.0 pub  0.192( 7) LB   1.56 cpu   60.0 | cut 0.967 (n=15)
+pyramid_range3_3d           n=100 seed=2 att=20 | B0: 20 mk  3549.5 pub 15.417(15) LB 106.60 cpu    0.7 | B1: 20 mk  1564.5 pub  6.836(15) LB  47.91 cpu    8.7 | B2: 20 mk    42.0 pub  0.170(15) LB   1.26 cpu   60.0 | cut 0.973 (n=20)
+small_obstacles_range3_3d   n=100 seed=2 att=20 | B0: 20 mk  4374.5 pub 22.801( 1) LB  94.06 cpu    1.9 | B1: 20 mk  1552.5 pub  5.644( 1) LB  30.97 cpu   18.8 | B2: 20 mk    55.5 pub  0.263( 1) LB   1.04 cpu   60.0 | cut 0.964 (n=20)
+
+--- Part D run 1: per map/size: attempted; per arm solved, median makespan, paired median ratio to published (pairs), median ratio to LB, median CPU s; median cut (B1-B2)/B1 ---
+offices_range1              n= 50 seed=0 att=20 | B0: 20 mk   945.0 pub  1.454(20) LB  18.25 cpu    0.5 | B1: 20 mk   835.5 pub  1.261(20) LB  14.75 cpu    0.1 | B2: 20 mk   218.0 pub  0.351(20) LB   4.41 cpu   47.5 | cut 0.740 (n=20)
+parallel_range4             n= 50 seed=0 att=20 | B0: 13 mk  2237.0 pub 11.860(13) LB  43.34 cpu    0.2 | B1: 13 mk   852.0 pub  4.769(13) LB  19.26 cpu    1.8 | B2: 13 mk    61.0 pub  0.266(13) LB   1.19 cpu   10.6 | cut 0.935 (n=13)
+pyramid_range3_3d           n= 50 seed=0 att=20 | B0: 20 mk  1249.5 pub  7.268(20) LB  48.15 cpu    0.2 | B1: 20 mk   574.5 pub  3.049(20) LB  19.58 cpu    0.6 | B2: 20 mk    33.5 pub  0.188(20) LB   1.11 cpu   12.0 | cut 0.942 (n=20)
+small_obstacles_range3_3d   n= 50 seed=0 att=20 | B0: 19 mk  2695.0 pub  6.863(17) LB  47.28 cpu    0.6 | B1: 19 mk   621.0 pub  1.931(17) LB  11.40 cpu    6.0 | B2: 19 mk    62.0 pub  0.163(17) LB   1.06 cpu    2.7 | cut 0.902 (n=19)
+offices_range1              n=100 seed=0 att=20 | B0: 20 mk  2636.0 pub  1.544( 1) LB  51.85 cpu    1.6 | B1: 20 mk  2284.0 pub  1.318( 1) LB  46.15 cpu    3.4 | B2: 20 mk   428.5 pub  0.221( 1) LB   6.93 cpu  187.5 | cut 0.812 (n=20)
+parallel_range4             n=100 seed=0 att=20 | B0: 15 mk  4716.0 pub 12.703( 7) LB  80.23 cpu    0.6 | B1: 15 mk  2474.0 pub  6.577( 7) LB  40.74 cpu   14.5 | B2: 15 mk    80.0 pub  0.194( 7) LB   1.38 cpu   74.6 | cut 0.967 (n=15)
+pyramid_range3_3d           n=100 seed=0 att=20 | B0: 20 mk  3453.5 pub 14.299(15) LB 105.17 cpu    0.7 | B1: 20 mk  1553.5 pub  6.987(15) LB  48.83 cpu    9.3 | B2: 20 mk    42.5 pub  0.183(15) LB   1.26 cpu  112.0 | cut 0.973 (n=20)
+small_obstacles_range3_3d   n=100 seed=0 att=20 | B0: 20 mk  4399.5 pub 25.004( 1) LB  91.58 cpu    2.1 | B1: 20 mk  1551.0 pub  5.626( 1) LB  31.66 cpu   22.4 | B2: 20 mk    56.0 pub  0.263( 1) LB   1.08 cpu   19.4 | cut 0.962 (n=20)
+
+--- Part D run 2: per map/size: attempted; per arm solved, median makespan, paired median ratio to published (pairs), median ratio to LB, median CPU s; median cut (B1-B2)/B1 ---
+offices_range1              n= 50 seed=0 att=20 | B0: 20 mk   945.0 pub  1.454(20) LB  18.25 cpu    0.6 | B1: 20 mk   835.5 pub  1.261(20) LB  14.75 cpu    0.1 | B2: 20 mk   218.0 pub  0.351(20) LB   4.41 cpu   51.0 | cut 0.740 (n=20)
+parallel_range4             n= 50 seed=0 att=20 | B0: 13 mk  2237.0 pub 11.860(13) LB  43.34 cpu    0.2 | B1: 13 mk   852.0 pub  4.769(13) LB  19.26 cpu    1.9 | B2: 13 mk    61.0 pub  0.266(13) LB   1.19 cpu   11.6 | cut 0.935 (n=13)
+pyramid_range3_3d           n= 50 seed=0 att=20 | B0: 20 mk  1249.5 pub  7.268(20) LB  48.15 cpu    0.2 | B1: 20 mk   574.5 pub  3.049(20) LB  19.58 cpu    0.6 | B2: 20 mk    33.5 pub  0.188(20) LB   1.11 cpu   12.4 | cut 0.942 (n=20)
+small_obstacles_range3_3d   n= 50 seed=0 att=20 | B0: 19 mk  2695.0 pub  6.863(17) LB  47.28 cpu    0.6 | B1: 19 mk   621.0 pub  1.931(17) LB  11.40 cpu    5.9 | B2: 19 mk    62.0 pub  0.163(17) LB   1.06 cpu    2.8 | cut 0.902 (n=19)
+offices_range1              n=100 seed=0 att=20 | B0: 20 mk  2636.0 pub  1.544( 1) LB  51.85 cpu    1.7 | B1: 20 mk  2284.0 pub  1.318( 1) LB  46.15 cpu    3.9 | B2: 20 mk   428.5 pub  0.221( 1) LB   6.93 cpu  202.2 | cut 0.812 (n=20)
+parallel_range4             n=100 seed=0 att=20 | B0: 15 mk  4716.0 pub 12.703( 7) LB  80.23 cpu    0.6 | B1: 15 mk  2474.0 pub  6.577( 7) LB  40.74 cpu   14.0 | B2: 15 mk    80.0 pub  0.194( 7) LB   1.38 cpu   73.4 | cut 0.967 (n=15)
+pyramid_range3_3d           n=100 seed=0 att=20 | B0: 20 mk  3453.5 pub 14.299(15) LB 105.17 cpu    0.7 | B1: 20 mk  1553.5 pub  6.987(15) LB  48.83 cpu    9.4 | B2: 20 mk    42.5 pub  0.183(15) LB   1.26 cpu  112.2 | cut 0.973 (n=20)
+small_obstacles_range3_3d   n=100 seed=0 att=20 | B0: 20 mk  4399.5 pub 25.004( 1) LB  91.58 cpu    2.0 | B1: 20 mk  1551.0 pub  5.626( 1) LB  31.66 cpu   22.4 | B2: 20 mk    56.0 pub  0.263( 1) LB   1.08 cpu   19.3 | cut 0.962 (n=20)
+
+--- Part L: per map/size: attempted; per arm solved, median makespan, paired median ratio to published (pairs), median ratio to LB, median CPU s; median cut (B1-B2)/B1 ---
+offices_range1              n=150 seed=0 att=20 | B0: 20 mk  4979.5 pub    nan( 0) LB  75.85 cpu    3.1 | B1: 20 mk  4326.0 pub    nan( 0) LB  68.01 cpu   17.6 | B2: 20 mk   683.0 pub    nan( 0) LB  11.37 cpu  579.1 | cut 0.837 (n=20)
+parallel_range4             n=150 seed=0 att=20 | B0: 16 mk  8335.5 pub    nan( 0) LB 129.27 cpu    1.3 | B1: 16 mk  4764.0 pub    nan( 0) LB  73.48 cpu   65.1 | B2: 16 mk   131.5 pub    nan( 0) LB   2.01 cpu  527.0 | cut 0.972 (n=16)
+pyramid_range3_3d           n=150 seed=0 att=20 | B0: 19 mk  6096.0 pub    nan( 0) LB 190.50 cpu    1.6 | B1: 19 mk  2726.0 pub    nan( 0) LB  82.61 cpu   42.2 | B2: 19 mk    42.0 pub    nan( 0) LB   1.31 cpu  548.6 | cut 0.985 (n=19)
+small_obstacles_range3_3d   n=150 seed=0 att=20 | B0: 19 mk  8388.0 pub    nan( 0) LB 140.08 cpu    3.5 | B1: 19 mk  2704.0 pub    nan( 0) LB  50.60 cpu  124.7 | B2: 19 mk    59.0 pub    nan( 0) LB   1.07 cpu  114.7 | cut 0.979 (n=19)
+offices_range1              n=200 seed=0 att=20 | B0: 20 mk  7049.0 pub    nan( 0) LB 116.43 cpu    4.9 | B1: 20 mk  6432.5 pub    nan( 0) LB 106.53 cpu   61.5 | B2: 20 mk  4280.0 pub    nan( 0) LB  70.63 cpu  532.9 | cut 0.338 (n=20)
+parallel_range4             n=200 seed=0 att=20 | B0: 12 mk 13448.0 pub    nan( 0) LB 196.59 cpu    2.5 | B1: 12 mk  8165.5 pub    nan( 0) LB 130.33 cpu  187.6 | B2: 12 mk  7826.5 pub    nan( 0) LB 123.21 cpu  406.9 | cut 0.033 (n=12)
+pyramid_range3_3d           n=200 seed=0 att=20 | B0: 18 mk  7401.5 pub    nan( 0) LB 216.37 cpu    3.3 | B1: 18 mk  4069.5 pub    nan( 0) LB 119.65 cpu   72.9 | B2: 18 mk    48.5 pub    nan( 0) LB   1.43 cpu  520.7 | cut 0.988 (n=18)
+small_obstacles_range3_3d   n=200 seed=0 att=20 | B0: 20 mk 10481.5 pub    nan( 0) LB 183.84 cpu    6.4 | B1: 20 mk  3999.0 pub    nan( 0) LB  70.95 cpu  200.1 | B2: 20 mk    65.5 pub    nan( 0) LB   1.11 cpu  299.6 | cut 0.984 (n=20)
+offices_range1              n=300 seed=0 att=20 | B0: 20 mk 12898.0 pub    nan( 0) LB 184.32 cpu   10.3 | B1: 20 mk 12091.5 pub    nan( 0) LB 174.25 cpu  309.8 | B2: 20 mk 12071.0 pub    nan( 0) LB 173.83 cpu  276.8 | cut 0.002 (n=20)
+parallel_range4             n=300 seed=0 att=20 | B0:  9 mk 23291.0 pub    nan( 0) LB 381.82 cpu    7.6 | B1:  9 mk 16872.0 pub    nan( 0) LB 238.93 cpu  585.2 | B2:  9 mk 16872.0 pub    nan( 0) LB 238.93 cpu    0.0 | cut 0.000 (n=9)
+pyramid_range3_3d           n=300 seed=0 att=20 | B0:  0 mk     nan pub    nan( 0) LB    nan cpu    nan | B1:  0 mk     nan pub    nan( 0) LB    nan cpu    nan | B2:  0 mk     nan pub    nan( 0) LB    nan cpu    nan | cut nan (n=0)
+small_obstacles_range3_3d   n=300 seed=0 att=20 | B0: 20 mk 17114.5 pub    nan( 0) LB 252.19 cpu   15.3 | B1: 20 mk 11043.5 pub    nan( 0) LB 165.57 cpu  571.9 | B2: 20 mk 11043.5 pub    nan( 0) LB 164.30 cpu    0.8 | cut 0.000 (n=20)
+
+=== R1 seeds: at 50 robots, B2 paired median ratio to published <= 0.5 for each of seeds 0,1,2, on >= 3 of 4 maps ===
+R1 offices_range1: seed0: 0.351 (20 pairs), seed1: 0.406 (20 pairs), seed2: 0.358 (20 pairs) -> met
+R1 parallel_range4: seed0: 0.266 (13 pairs), seed1: 0.275 (13 pairs), seed2: 0.253 (13 pairs) -> met
+R1 pyramid_range3_3d: seed0: 0.188 (20 pairs), seed1: 0.185 (20 pairs), seed2: 0.183 (20 pairs) -> met
+R1 small_obstacles_range3_3d: seed0: 0.163 (17 pairs), seed1: 0.167 (17 pairs), seed2: 0.161 (17 pairs) -> met
+R1: 4/4 maps -> HOLDS
+
+=== R2 budget: under D (run 1) at 50 robots <= 0.5 on >= 3 of 4 maps, AND identical makespans in D runs 1 and 2 on every instance ===
+R2 offices_range1: D1 0.351 (20 pairs) -> met; (D2 0.351, 20 pairs)
+R2 parallel_range4: D1 0.266 (13 pairs) -> met; (D2 0.266, 13 pairs)
+R2 pyramid_range3_3d: D1 0.188 (20 pairs) -> met; (D2 0.188, 20 pairs)
+R2 small_obstacles_range3_3d: D1 0.163 (17 pairs) -> met; (D2 0.163, 17 pairs)
+D1 vs D2: instances 160 / 160; arm-instance pairs compared 454; differing: []
+D B2 stop reasons (both runs): {'budget': 216, 'tight': 78}
+R2: 4/4 maps; identical: True -> HOLDS
+
+=== R3 scale: at 200 robots, on >= 3 of 4 maps: B2 solves >= 10 AND median B2/LB <= 3.0 AND median cut (B1-B2)/B1 >= 0.30 ===
+R3 offices_range1: attempted 20, B0 solved 20, B2 solved 20, median B2/LB 70.63, median cut 0.338 (n=20) -> not met
+R3 parallel_range4: attempted 20, B0 solved 12, B2 solved 12, median B2/LB 123.21, median cut 0.033 (n=12) -> not met
+R3 pyramid_range3_3d: attempted 20, B0 solved 18, B2 solved 18, median B2/LB 1.43, median cut 0.988 (n=18) -> met
+R3 small_obstacles_range3_3d: attempted 20, B0 solved 20, B2 solved 20, median B2/LB 1.11, median cut 0.984 (n=20) -> met
+L B2 stop reasons by size: {(150, 'budget'): 9, (150, 'cap'): 51, (150, 'tight'): 14, (200, 'cap'): 62, (200, 'tight'): 8, (300, 'cap'): 49} | B1 stopped by the 600 s cap: [('parallel_range4', 300, 1, 0), ('parallel_range4', 300, 0, 0), ('parallel_range4', 300, 10, 0), ('parallel_range4', 300, 11, 0), ('parallel_range4', 300, 12, 0), ('parallel_range4', 300, 16, 0), ('parallel_range4', 300, 17, 0), ('parallel_range4', 300, 18, 0), ('parallel_range4', 300, 19, 0), ('small_obstacles_range3_3d', 300, 2, 0), ('small_obstacles_range3_3d', 300, 3, 0), ('small_obstacles_range3_3d', 300, 4, 0), ('small_obstacles_range3_3d', 300, 5, 0), ('small_obstacles_range3_3d', 300, 7, 0), ('small_obstacles_range3_3d', 300, 8, 0), ('small_obstacles_range3_3d', 300, 9, 0), ('small_obstacles_range3_3d', 300, 10, 0), ('small_obstacles_range3_3d', 300, 12, 0), ('small_obstacles_range3_3d', 300, 13, 0), ('small_obstacles_range3_3d', 300, 14, 0), ('small_obstacles_range3_3d', 300, 15, 0), ('small_obstacles_range3_3d', 300, 18, 0), ('small_obstacles_range3_3d', 300, 19, 0)]
+R3: 2/4 maps -> FAILS
+
+VERDICT: NOT ROBUST (failed: R3)
+
+=== Report only ===
+300 robots (part L): see Part L table rows n=300 above. Summary:
+  offices_range1: attempted 20, B0 solved 20, B2 solved 20, median B2 mk 12071.0, B2/LB 173.83, B2/pub nan (0 pairs), cut 0.002
+  parallel_range4: attempted 20, B0 solved 9, B2 solved 9, median B2 mk 16872, B2/LB 238.93, B2/pub nan (0 pairs), cut 0.000
+  pyramid_range3_3d: attempted 20, B0 solved 0, B2 solved 0, median B2 mk nan, B2/LB nan, B2/pub nan (0 pairs), cut nan
+  small_obstacles_range3_3d: attempted 20, B0 solved 20, B2 solved 20, median B2 mk 11043.5, B2/LB 164.30, B2/pub nan (0 pairs), cut 0.000
+100 robots per seed (part S):
+  offices_range1: seed0: solved 20, B2/LB 13.61, B2/pub 0.547 (1), cut 0.673; seed1: solved 20, B2/LB 15.38, B2/pub 0.334 (1), cut 0.675; seed2: solved 20, B2/LB 12.12, B2/pub 0.564 (1), cut 0.683
+  parallel_range4: seed0: solved 15, B2/LB 1.38, B2/pub 0.194 (7), cut 0.967; seed1: solved 15, B2/LB 1.48, B2/pub 0.208 (7), cut 0.967; seed2: solved 15, B2/LB 1.56, B2/pub 0.192 (7), cut 0.967
+  pyramid_range3_3d: seed0: solved 20, B2/LB 1.26, B2/pub 0.183 (15), cut 0.973; seed1: solved 20, B2/LB 1.31, B2/pub 0.182 (15), cut 0.971; seed2: solved 20, B2/LB 1.26, B2/pub 0.170 (15), cut 0.973
+  small_obstacles_range3_3d: seed0: solved 20, B2/LB 1.08, B2/pub 0.263 (1), cut 0.962; seed1: solved 20, B2/LB 1.04, B2/pub 0.270 (1), cut 0.964; seed2: solved 20, B2/LB 1.04, B2/pub 0.263 (1), cut 0.964
+Wilcoxon signed-rank (exact, two-sided), B2 vs published makespan, 50 robots, part S seed 0:
+  offices_range1: pairs 20, B2 shorter in 18, longer in 1, W+ 7.0, n(nonzero) 19, p = 7.25e-05
+  parallel_range4: pairs 13, B2 shorter in 13, longer in 0, W+ 0.0, n(nonzero) 13, p = 0.000244
+  pyramid_range3_3d: pairs 20, B2 shorter in 20, longer in 0, W+ 0.0, n(nonzero) 20, p = 1.91e-06
+  small_obstacles_range3_3d: pairs 17, B2 shorter in 17, longer in 0, W+ 0.0, n(nonzero) 17, p = 1.53e-05
+Spread of B2 makespan over seeds 0,1,2 (median over instances solved in all 3 seeds of max/min):
+  offices_range1 n=50: instances 20, median max/min 1.487, max 7.167
+  parallel_range4 n=50: instances 13, median max/min 1.034, max 1.333
+  pyramid_range3_3d n=50: instances 20, median max/min 1.073, max 1.641
+  small_obstacles_range3_3d n=50: instances 19, median max/min 1.038, max 1.147
+  offices_range1 n=100: instances 20, median max/min 1.523, max 12.684
+  parallel_range4 n=100: instances 15, median max/min 1.244, max 4.700
+  pyramid_range3_3d n=100: instances 20, median max/min 1.143, max 1.421
+  small_obstacles_range3_3d n=100: instances 20, median max/min 1.072, max 1.286
+B0 solved per seed at 50/100 (part S): {('offices_range1', 50, 0): 20, ('offices_range1', 50, 1): 20, ('offices_range1', 50, 2): 20, ('offices_range1', 100, 0): 20, ('offices_range1', 100, 1): 20, ('offices_range1', 100, 2): 20, ('parallel_range4', 50, 0): 13, ('parallel_range4', 50, 1): 13, ('parallel_range4', 50, 2): 13, ('parallel_range4', 100, 0): 15, ('parallel_range4', 100, 1): 15, ('parallel_range4', 100, 2): 15, ('pyramid_range3_3d', 50, 0): 20, ('pyramid_range3_3d', 50, 1): 20, ('pyramid_range3_3d', 50, 2): 20, ('pyramid_range3_3d', 100, 0): 20, ('pyramid_range3_3d', 100, 1): 20, ('pyramid_range3_3d', 100, 2): 20, ('small_obstacles_range3_3d', 50, 0): 19, ('small_obstacles_range3_3d', 50, 1): 19, ('small_obstacles_range3_3d', 50, 2): 19, ('small_obstacles_range3_3d', 100, 0): 20, ('small_obstacles_range3_3d', 100, 1): 20, ('small_obstacles_range3_3d', 100, 2): 20}
+
+Part L diagnostics (seed 0): per map and size, B2 stop reasons, median B2 PIBT step calls vs budget, median B1 and B2 CPU s
+  offices_range1 n=150: stops {'cap': 20}, calls 525735.0 of budget 870000, B1 cpu 18, B2 cpu 579, B1 capped 0
+  parallel_range4 n=150: stops {'cap': 11, 'budget': 5}, calls 786619.5 of budget 870000, B1 cpu 65, B2 cpu 527, B1 capped 0
+  pyramid_range3_3d n=150: stops {'cap': 15, 'budget': 3, 'tight': 1}, calls 642899 of budget 870000, B1 cpu 42, B2 cpu 549, B1 capped 0
+  small_obstacles_range3_3d n=150: stops {'tight': 13, 'cap': 5, 'budget': 1}, calls 16807 of budget 870000, B1 cpu 125, B2 cpu 115, B1 capped 0
+  offices_range1 n=200: stops {'cap': 20}, calls 55498.0 of budget 1160000, B1 cpu 62, B2 cpu 533, B1 capped 0
+  parallel_range4 n=200: stops {'cap': 12}, calls 7710.5 of budget 1160000, B1 cpu 188, B2 cpu 407, B1 capped 0
+  pyramid_range3_3d n=200: stops {'cap': 18}, calls 185393.0 of budget 1160000, B1 cpu 73, B2 cpu 521, B1 capped 0
+  small_obstacles_range3_3d n=200: stops {'cap': 12, 'tight': 8}, calls 4727.0 of budget 1160000, B1 cpu 200, B2 cpu 300, B1 capped 0
+  offices_range1 n=300: stops {'cap': 20}, calls 6235.5 of budget 1740000, B1 cpu 310, B2 cpu 277, B1 capped 0
+  parallel_range4 n=300: stops {'cap': 9}, calls 0 of budget 1740000, B1 cpu 585, B2 cpu 0, B1 capped 9
+  pyramid_range3_3d n=300: no B2 plans
+  small_obstacles_range3_3d n=300: stops {'cap': 20}, calls 0.0 of budget 1740000, B1 cpu 572, B2 cpu 1, B1 capped 14

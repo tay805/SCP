@@ -1,0 +1,122 @@
+instance-runs with no program output: []; replaced by 0 rows from revive_results_rerun.jsonl
+parts: ['s0_c60', 's0_c600', 's1_c60', 's2_c60'] | binaries: ['fast_frozen'] | F params: [''] | caps: [('s0_c60', 60.0), ('s0_c600', 600.0), ('s1_c60', 60.0), ('s2_c60', 60.0)]
+solved plans failing the in-program checker: []
+B0-solved instances without a checked F plan: []
+
+=== Per-map tables (published best = logged longest_path - 1) ===
+
+--- part s0_c600, n=50 ---
+offices_range1              att 20 B0 solved 20 F checked 20 | B0 mk 945.0 F mk 196.5 LB 61.5 | F/LB 3.659 | F cpu median 600.0 max 600.1 | stops {'cap': 20}
+                            published available 20/20, median published-1 708.5; paired F/(published-1) median 0.290 over 20 pairs; F shorter in 19/20 (equal 0); Wilcoxon signed-rank exact two-sided p = 1.91e-05 (n nonzero 20)
+parallel_range4             att 20 B0 solved 13 F checked 13 | B0 mk 2237 F mk 60 LB 49 | F/LB 1.045 | F cpu median 5.7 max 600.0 | stops {'atLB': 3, 'cap': 4, 'tight': 6}
+                            published available 20/20, median published-1 244.5; paired F/(published-1) median 0.263 over 13 pairs; F shorter in 13/13 (equal 0); Wilcoxon signed-rank exact two-sided p = 0.000244 (n nonzero 13)
+pyramid_range3_3d           att 20 B0 solved 20 F checked 20 | B0 mk 1249.5 F mk 33.5 LB 30.0 | F/LB 1.050 | F cpu median 0.5 max 600.0 | stops {'cap': 8, 'atLB': 9, 'tight': 3}
+                            published available 20/20, median published-1 192.0; paired F/(published-1) median 0.186 over 20 pairs; F shorter in 20/20 (equal 0); Wilcoxon signed-rank exact two-sided p = 1.91e-06 (n nonzero 20)
+small_obstacles_range3_3d   att 20 B0 solved 19 F checked 19 | B0 mk 2695 F mk 60 LB 52 | F/LB 1.071 | F cpu median 2.8 max 600.0 | stops {'atLB': 9, 'cap': 9, 'tight': 1}
+                            published available 18/20, median published-1 335.5; paired F/(published-1) median 0.171 over 17 pairs; F shorter in 17/17 (equal 0); Wilcoxon signed-rank exact two-sided p = 1.53e-05 (n nonzero 17)
+
+--- part s0_c60, n=50 ---
+offices_range1              att 20 B0 solved 20 F checked 20 | B0 mk 945.0 F mk 205.0 LB 61.5 | F/LB 4.026 | F cpu median 60.0 max 60.1 | stops {'cap': 20}
+                            published available 20/20, median published-1 708.5; paired F/(published-1) median 0.314 over 20 pairs; F shorter in 19/20 (equal 0); Wilcoxon signed-rank exact two-sided p = 3.62e-05 (n nonzero 20)
+parallel_range4             att 20 B0 solved 13 F checked 13 | B0 mk 2237 F mk 60 LB 49 | F/LB 1.045 | F cpu median 7.2 max 60.0 | stops {'atLB': 3, 'cap': 5, 'tight': 5}
+                            published available 20/20, median published-1 244.5; paired F/(published-1) median 0.268 over 13 pairs; F shorter in 13/13 (equal 0); Wilcoxon signed-rank exact two-sided p = 0.000244 (n nonzero 13)
+pyramid_range3_3d           att 20 B0 solved 20 F checked 20 | B0 mk 1249.5 F mk 33.5 LB 30.0 | F/LB 1.050 | F cpu median 0.6 max 60.0 | stops {'cap': 8, 'atLB': 9, 'tight': 3}
+                            published available 20/20, median published-1 192.0; paired F/(published-1) median 0.186 over 20 pairs; F shorter in 20/20 (equal 0); Wilcoxon signed-rank exact two-sided p = 1.91e-06 (n nonzero 20)
+small_obstacles_range3_3d   att 20 B0 solved 19 F checked 19 | B0 mk 2695 F mk 60 LB 52 | F/LB 1.071 | F cpu median 3.0 max 60.0 | stops {'atLB': 9, 'cap': 9, 'tight': 1}
+                            published available 18/20, median published-1 335.5; paired F/(published-1) median 0.171 over 17 pairs; F shorter in 17/17 (equal 0); Wilcoxon signed-rank exact two-sided p = 1.53e-05 (n nonzero 17)
+
+--- part s1_c60, n=50 ---
+offices_range1              att 20 B0 solved 20 F checked 20 | B0 mk 1090.5 F mk 219.0 LB 61.5 | F/LB 3.913 | F cpu median 60.0 max 60.1 | stops {'cap': 20}
+                            published available 20/20, median published-1 708.5; paired F/(published-1) median 0.377 over 20 pairs; F shorter in 19/20 (equal 0); Wilcoxon signed-rank exact two-sided p = 3.81e-06 (n nonzero 20)
+parallel_range4             att 20 B0 solved 13 F checked 13 | B0 mk 2696 F mk 59 LB 49 | F/LB 1.059 | F cpu median 60.0 max 60.0 | stops {'atLB': 4, 'cap': 7, 'tight': 2}
+                            published available 20/20, median published-1 244.5; paired F/(published-1) median 0.259 over 13 pairs; F shorter in 13/13 (equal 0); Wilcoxon signed-rank exact two-sided p = 0.000244 (n nonzero 13)
+pyramid_range3_3d           att 20 B0 solved 20 F checked 20 | B0 mk 1427.0 F mk 33.5 LB 30.0 | F/LB 1.050 | F cpu median 0.7 max 60.0 | stops {'tight': 3, 'atLB': 9, 'cap': 8}
+                            published available 20/20, median published-1 192.0; paired F/(published-1) median 0.192 over 20 pairs; F shorter in 20/20 (equal 0); Wilcoxon signed-rank exact two-sided p = 1.91e-06 (n nonzero 20)
+small_obstacles_range3_3d   att 20 B0 solved 19 F checked 19 | B0 mk 2573 F mk 57 LB 52 | F/LB 1.036 | F cpu median 2.9 max 60.0 | stops {'atLB': 7, 'cap': 9, 'tight': 3}
+                            published available 18/20, median published-1 335.5; paired F/(published-1) median 0.161 over 17 pairs; F shorter in 17/17 (equal 0); Wilcoxon signed-rank exact two-sided p = 1.53e-05 (n nonzero 17)
+
+--- part s2_c60, n=50 ---
+offices_range1              att 20 B0 solved 20 F checked 20 | B0 mk 997.0 F mk 212.0 LB 61.5 | F/LB 3.430 | F cpu median 60.0 max 60.1 | stops {'cap': 20}
+                            published available 20/20, median published-1 708.5; paired F/(published-1) median 0.344 over 20 pairs; F shorter in 19/20 (equal 0); Wilcoxon signed-rank exact two-sided p = 3.81e-06 (n nonzero 20)
+parallel_range4             att 20 B0 solved 13 F checked 13 | B0 mk 2452 F mk 57 LB 49 | F/LB 1.051 | F cpu median 4.6 max 60.0 | stops {'tight': 5, 'cap': 4, 'atLB': 4}
+                            published available 20/20, median published-1 244.5; paired F/(published-1) median 0.250 over 13 pairs; F shorter in 13/13 (equal 0); Wilcoxon signed-rank exact two-sided p = 0.000244 (n nonzero 13)
+pyramid_range3_3d           att 20 B0 solved 20 F checked 20 | B0 mk 1377.5 F mk 33.5 LB 30.0 | F/LB 1.032 | F cpu median 0.5 max 60.0 | stops {'cap': 8, 'atLB': 9, 'tight': 3}
+                            published available 20/20, median published-1 192.0; paired F/(published-1) median 0.183 over 20 pairs; F shorter in 20/20 (equal 0); Wilcoxon signed-rank exact two-sided p = 1.91e-06 (n nonzero 20)
+small_obstacles_range3_3d   att 20 B0 solved 19 F checked 19 | B0 mk 2527 F mk 58 LB 52 | F/LB 1.018 | F cpu median 1.9 max 60.0 | stops {'atLB': 9, 'cap': 7, 'tight': 3}
+                            published available 18/20, median published-1 335.5; paired F/(published-1) median 0.177 over 17 pairs; F shorter in 17/17 (equal 0); Wilcoxon signed-rank exact two-sided p = 1.53e-05 (n nonzero 17)
+
+--- part s0_c600, n=150 ---
+offices_range1              att 20 B0 solved 20 F checked 20 | B0 mk 4979.5 F mk 516.0 LB 66.5 | F/LB 9.039 | F cpu median 600.0 max 600.5 | stops {'cap': 20}
+parallel_range4             att 20 B0 solved 16 F checked 16 | B0 mk 8335.5 F mk 106.0 LB 65.0 | F/LB 1.643 | F cpu median 600.0 max 600.0 | stops {'cap': 15, 'tight': 1}
+pyramid_range3_3d           att 20 B0 solved 19 F checked 19 | B0 mk 6096 F mk 38 LB 33 | F/LB 1.125 | F cpu median 600.0 max 600.7 | stops {'cap': 16, 'atLB': 3}
+small_obstacles_range3_3d   att 20 B0 solved 19 F checked 19 | B0 mk 8388 F mk 56 LB 53 | F/LB 1.046 | F cpu median 23.7 max 600.1 | stops {'atLB': 8, 'tight': 3, 'cap': 8}
+
+=== C1 (50 robots, seed 0, cap 600): F / published best <= 0.50 on >= 3 of 4 maps ===
+C1 offices_range1: paired median 0.290 over 20 pairs -> met
+C1 parallel_range4: paired median 0.263 over 13 pairs -> met
+C1 pyramid_range3_3d: paired median 0.186 over 20 pairs -> met
+C1 small_obstacles_range3_3d: paired median 0.171 over 17 pairs -> met
+C1: 4/4 -> HOLDS
+
+=== C2 (50 robots, cap 60): F / published best <= 0.70 on >= 3 of 4 maps, for each of seeds 0, 1, 2 ===
+C2 seed 0 offices_range1: paired median 0.314 over 20 pairs -> met
+C2 seed 0 parallel_range4: paired median 0.268 over 13 pairs -> met
+C2 seed 0 pyramid_range3_3d: paired median 0.186 over 20 pairs -> met
+C2 seed 0 small_obstacles_range3_3d: paired median 0.171 over 17 pairs -> met
+C2 seed 0: 4/4 -> holds
+C2 seed 1 offices_range1: paired median 0.377 over 20 pairs -> met
+C2 seed 1 parallel_range4: paired median 0.259 over 13 pairs -> met
+C2 seed 1 pyramid_range3_3d: paired median 0.192 over 20 pairs -> met
+C2 seed 1 small_obstacles_range3_3d: paired median 0.161 over 17 pairs -> met
+C2 seed 1: 4/4 -> holds
+C2 seed 2 offices_range1: paired median 0.344 over 20 pairs -> met
+C2 seed 2 parallel_range4: paired median 0.250 over 13 pairs -> met
+C2 seed 2 pyramid_range3_3d: paired median 0.183 over 20 pairs -> met
+C2 seed 2 small_obstacles_range3_3d: paired median 0.177 over 17 pairs -> met
+C2 seed 2: 4/4 -> holds
+C2: HOLDS
+
+=== C3 (150 robots, seed 0, cap 600): F / LB <= 3.0 on >= 3 of 4 maps, each counted map with >= 10 B0-solved ===
+C3 offices_range1: B0 solved 20, F median/LB 9.039 -> not met
+C3 parallel_range4: B0 solved 16, F median/LB 1.643 -> met
+C3 pyramid_range3_3d: B0 solved 19, F median/LB 1.125 -> met
+C3 small_obstacles_range3_3d: B0 solved 19, F median/LB 1.046 -> met
+C3: 3/4 -> HOLDS
+
+VERDICT: CONFIRMED
+
+=== Report only: sensitivity with published best = logged longest_path (no -1) ===
+s0_c600 {'offices_range1': 0.289, 'parallel_range4': 0.262, 'pyramid_range3_3d': 0.185, 'small_obstacles_range3_3d': 0.17}
+s0_c60 {'offices_range1': 0.314, 'parallel_range4': 0.266, 'pyramid_range3_3d': 0.185, 'small_obstacles_range3_3d': 0.17}
+s1_c60 {'offices_range1': 0.377, 'parallel_range4': 0.258, 'pyramid_range3_3d': 0.191, 'small_obstacles_range3_3d': 0.161}
+s2_c60 {'offices_range1': 0.343, 'parallel_range4': 0.249, 'pyramid_range3_3d': 0.182, 'small_obstacles_range3_3d': 0.176}
+
+=== Report only: published solvers' own logged 'time' column at 50 robots (public CSV logs; unit not stated in the log header, likely seconds; NOT DIRECTLY COMPARABLE: different machine, different runs) ===
+offices_range1
+  CCASTAR_SWAPPING_logs      successes  0: time median nan max nan | failures 20: time median 118.62
+  ODRM_SWAPPING_logs         successes  0: time median nan max nan | failures 20: time median 119.16
+  CODM_SWAPPING_logs         successes 18: time median 11.19 max 85.52 | failures  2: time median 68.81
+  CODM-BIDIR_SWAPPING_logs   successes 19: time median 11.10 max 78.00 | failures  1: time median 116.04
+  CODM-OPT_SWAPPING_logs     successes 20: time median 7.45 max 57.15 | failures  0: time median nan
+  time of the solver giving the published best: median 7.28 over 20 instances
+parallel_range4
+  CCASTAR_SWAPPING_logs      successes  2: time median 76.02 max 105.45 | failures 18: time median 119.99
+  ODRM_SWAPPING_logs         successes  0: time median nan max nan | failures 20: time median 114.58
+  CODM_SWAPPING_logs         successes 20: time median 9.04 max 110.32 | failures  0: time median nan
+  CODM-BIDIR_SWAPPING_logs   successes 19: time median 10.96 max 86.22 | failures  1: time median 119.92
+  CODM-OPT_SWAPPING_logs     successes 19: time median 6.23 max 77.78 | failures  1: time median 119.91
+  time of the solver giving the published best: median 6.35 over 20 instances
+pyramid_range3_3d
+  CCASTAR_SWAPPING_logs      successes  2: time median 94.83 max 99.26 | failures 18: time median 119.99
+  ODRM_SWAPPING_logs         successes  0: time median nan max nan | failures 20: time median 119.29
+  CODM_SWAPPING_logs         successes 20: time median 11.85 max 65.19 | failures  0: time median nan
+  CODM-BIDIR_SWAPPING_logs   successes 18: time median 11.65 max 91.02 | failures  2: time median 119.88
+  CODM-OPT_SWAPPING_logs     successes 18: time median 10.44 max 114.11 | failures  2: time median 119.86
+  time of the solver giving the published best: median 9.94 over 20 instances
+small_obstacles_range3_3d
+  CCASTAR_SWAPPING_logs      successes  1: time median 118.07 max 118.07 | failures 19: time median 119.95
+  ODRM_SWAPPING_logs         successes  0: time median nan max nan | failures 20: time median 119.37
+  CODM_SWAPPING_logs         successes 16: time median 30.54 max 115.13 | failures  4: time median 118.81
+  CODM-BIDIR_SWAPPING_logs   successes 15: time median 34.60 max 115.39 | failures  5: time median 119.02
+  CODM-OPT_SWAPPING_logs     successes 12: time median 31.49 max 110.34 | failures  8: time median 118.96
+  time of the solver giving the published best: median 39.82 over 18 instances

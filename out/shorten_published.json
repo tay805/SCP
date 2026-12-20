@@ -1,0 +1,5451 @@
+{
+"_failed": [],
+"_solvers": [
+"CCASTAR_SWAPPING_logs",
+"ODRM_SWAPPING_logs",
+"CODM_SWAPPING_logs",
+"CODM-BIDIR_SWAPPING_logs",
+"CODM-OPT_SWAPPING_logs"
+],
+"_source": "https://raw.githubusercontent.com/VictorienDesbois/codm_star/main/experiments/results/compute_results/logs/",
+"offices_range1|100|0": {
+"instance": 0,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 117.37
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 94.39
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 94.23
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 115.59
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.22
+}
+},
+"size": 100
+},
+"offices_range1|100|1": {
+"instance": 1,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.83
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 115.42
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 115.17
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 111.95
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.12
+}
+},
+"size": 100
+},
+"offices_range1|100|10": {
+"instance": 10,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 117.85
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.41
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.83
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 113.41
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.39
+}
+},
+"size": 100
+},
+"offices_range1|100|11": {
+"instance": 11,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.05
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 106.35
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 106.42
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 106.67
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.3
+}
+},
+"size": 100
+},
+"offices_range1|100|12": {
+"instance": 12,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.61
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 112.56
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 113.06
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 109.11
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.44
+}
+},
+"size": 100
+},
+"offices_range1|100|13": {
+"instance": 13,
+"map": "offices_range1",
+"published_best": 1718,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.98
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 115.73
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 1718,
+"success": 1,
+"time": 106.48
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 113.48
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.37
+}
+},
+"size": 100
+},
+"offices_range1|100|14": {
+"instance": 14,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 117.91
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.76
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.97
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 115.1
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.4
+}
+},
+"size": 100
+},
+"offices_range1|100|15": {
+"instance": 15,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 110.7
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 110.4
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 110.34
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.42
+}
+},
+"size": 100
+},
+"offices_range1|100|16": {
+"instance": 16,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.91
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 111.16
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 111.93
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 110.09
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.45
+}
+},
+"size": 100
+},
+"offices_range1|100|17": {
+"instance": 17,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.09
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.52
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.8
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 112.32
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.32
+}
+},
+"size": 100
+},
+"offices_range1|100|18": {
+"instance": 18,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.9
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.19
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.57
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 114.81
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.21
+}
+},
+"size": 100
+},
+"offices_range1|100|19": {
+"instance": 19,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 114.12
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 114.74
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 114.7
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.42
+}
+},
+"size": 100
+},
+"offices_range1|100|2": {
+"instance": 2,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.32
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 115.37
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 115.81
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 112.77
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.37
+}
+},
+"size": 100
+},
+"offices_range1|100|3": {
+"instance": 3,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 115.86
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.24
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 115.11
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.44
+}
+},
+"size": 100
+},
+"offices_range1|100|4": {
+"instance": 4,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.91
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 104.59
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.34
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 106.05
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.56
+}
+},
+"size": 100
+},
+"offices_range1|100|5": {
+"instance": 5,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 115.51
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 115.82
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 115.26
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 65.76
+}
+},
+"size": 100
+},
+"offices_range1|100|6": {
+"instance": 6,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.94
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 113.29
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 114.27
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 109.51
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.48
+}
+},
+"size": 100
+},
+"offices_range1|100|7": {
+"instance": 7,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.08
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 108.66
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 110.89
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 106.7
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.36
+}
+},
+"size": 100
+},
+"offices_range1|100|8": {
+"instance": 8,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.59
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 114.98
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 111.74
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 112.1
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.31
+}
+},
+"size": 100
+},
+"offices_range1|100|9": {
+"instance": 9,
+"map": "offices_range1",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.08
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 113.49
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 113.93
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 112.69
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.29
+}
+},
+"size": 100
+},
+"offices_range1|50|0": {
+"instance": 0,
+"map": "offices_range1",
+"published_best": 1136,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 1136,
+"success": 1,
+"time": 15.69
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 1522,
+"success": 1,
+"time": 12.39
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 3717,
+"success": 1,
+"time": 54.35
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.17
+}
+},
+"size": 50
+},
+"offices_range1|50|1": {
+"instance": 1,
+"map": "offices_range1",
+"published_best": 1773,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.39
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 1883,
+"success": 1,
+"time": 20.36
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 1773,
+"success": 1,
+"time": 19.06
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 2820,
+"success": 1,
+"time": 29.24
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 104.03
+}
+},
+"size": 50
+},
+"offices_range1|50|10": {
+"instance": 10,
+"map": "offices_range1",
+"published_best": 852,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.38
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 852,
+"success": 1,
+"time": 14.93
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 924,
+"success": 1,
+"time": 11.65
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 1309,
+"success": 1,
+"time": 18.42
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.19
+}
+},
+"size": 50
+},
+"offices_range1|50|11": {
+"instance": 11,
+"map": "offices_range1",
+"published_best": 430,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.98
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 430,
+"success": 1,
+"time": 5.12
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 597,
+"success": 1,
+"time": 6.27
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 430,
+"success": 1,
+"time": 5.0
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.23
+}
+},
+"size": 50
+},
+"offices_range1|50|12": {
+"instance": 12,
+"map": "offices_range1",
+"published_best": 544,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 117.32
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 544,
+"success": 1,
+"time": 7.99
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 803,
+"success": 1,
+"time": 8.53
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 613,
+"success": 1,
+"time": 9.19
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 101.3
+}
+},
+"size": 50
+},
+"offices_range1|50|13": {
+"instance": 13,
+"map": "offices_range1",
+"published_best": 689,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 689,
+"success": 1,
+"time": 7.35
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 783,
+"success": 1,
+"time": 4.77
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 62.22
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.25
+}
+},
+"size": 50
+},
+"offices_range1|50|14": {
+"instance": 14,
+"map": "offices_range1",
+"published_best": 795,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 2287,
+"success": 1,
+"time": 36.63
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 795,
+"success": 1,
+"time": 6.19
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 2287,
+"success": 1,
+"time": 36.11
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 97.88
+}
+},
+"size": 50
+},
+"offices_range1|50|15": {
+"instance": 15,
+"map": "offices_range1",
+"published_best": 879,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 117.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 879,
+"success": 1,
+"time": 11.33
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 879,
+"success": 1,
+"time": 10.65
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 879,
+"success": 1,
+"time": 11.13
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.25
+}
+},
+"size": 50
+},
+"offices_range1|50|16": {
+"instance": 16,
+"map": "offices_range1",
+"published_best": 1358,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 117.98
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.04
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 1358,
+"success": 1,
+"time": 21.2
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 75.41
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.15
+}
+},
+"size": 50
+},
+"offices_range1|50|17": {
+"instance": 17,
+"map": "offices_range1",
+"published_best": 538,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 117.61
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 538,
+"success": 1,
+"time": 5.64
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 538,
+"success": 1,
+"time": 5.26
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 634,
+"success": 1,
+"time": 6.99
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.12
+}
+},
+"size": 50
+},
+"offices_range1|50|18": {
+"instance": 18,
+"map": "offices_range1",
+"published_best": 281,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.91
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 281,
+"success": 1,
+"time": 2.73
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 281,
+"success": 1,
+"time": 2.57
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 281,
+"success": 1,
+"time": 2.72
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.29
+}
+},
+"size": 50
+},
+"offices_range1|50|19": {
+"instance": 19,
+"map": "offices_range1",
+"published_best": 826,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 5806,
+"success": 1,
+"time": 78.0
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 826,
+"success": 1,
+"time": 7.21
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 5897,
+"success": 1,
+"time": 85.52
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.23
+}
+},
+"size": 50
+},
+"offices_range1|50|2": {
+"instance": 2,
+"map": "offices_range1",
+"published_best": 820,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.33
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 820,
+"success": 1,
+"time": 22.56
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 872,
+"success": 1,
+"time": 11.45
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 898,
+"success": 1,
+"time": 21.01
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.29
+}
+},
+"size": 50
+},
+"offices_range1|50|3": {
+"instance": 3,
+"map": "offices_range1",
+"published_best": 397,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 117.73
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 397,
+"success": 1,
+"time": 6.76
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 397,
+"success": 1,
+"time": 6.4
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 397,
+"success": 1,
+"time": 6.68
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 43.62
+}
+},
+"size": 50
+},
+"offices_range1|50|4": {
+"instance": 4,
+"map": "offices_range1",
+"published_best": 564,
+"published_solver": "CODM_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 117.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 1701,
+"success": 1,
+"time": 12.58
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 739,
+"success": 1,
+"time": 8.8
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 564,
+"success": 1,
+"time": 5.77
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.02
+}
+},
+"size": 50
+},
+"offices_range1|50|5": {
+"instance": 5,
+"map": "offices_range1",
+"published_best": 730,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.63
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 1240,
+"success": 1,
+"time": 10.84
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 730,
+"success": 1,
+"time": 7.68
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 2474,
+"success": 1,
+"time": 20.5
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.24
+}
+},
+"size": 50
+},
+"offices_range1|50|6": {
+"instance": 6,
+"map": "offices_range1",
+"published_best": 265,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.61
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 265,
+"success": 1,
+"time": 2.35
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 265,
+"success": 1,
+"time": 2.25
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 265,
+"success": 1,
+"time": 2.23
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 96.78
+}
+},
+"size": 50
+},
+"offices_range1|50|7": {
+"instance": 7,
+"map": "offices_range1",
+"published_best": 257,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.86
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 1017,
+"success": 1,
+"time": 9.16
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 257,
+"success": 1,
+"time": 1.46
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 518,
+"success": 1,
+"time": 6.08
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.48
+}
+},
+"size": 50
+},
+"offices_range1|50|8": {
+"instance": 8,
+"map": "offices_range1",
+"published_best": 2598,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 2598,
+"success": 1,
+"time": 60.27
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 2598,
+"success": 1,
+"time": 57.15
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 2598,
+"success": 1,
+"time": 60.3
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.26
+}
+},
+"size": 50
+},
+"offices_range1|50|9": {
+"instance": 9,
+"map": "offices_range1",
+"published_best": 281,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.63
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 1136,
+"success": 1,
+"time": 11.1
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 281,
+"success": 1,
+"time": 3.38
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 1173,
+"success": 1,
+"time": 11.25
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 117.73
+}
+},
+"size": 50
+},
+"parallel_range4|100|0": {
+"instance": 0,
+"map": "parallel_range4",
+"published_best": 740,
+"published_solver": "CODM_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 771,
+"success": 1,
+"time": 118.04
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 771,
+"success": 1,
+"time": 107.09
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 740,
+"success": 1,
+"time": 107.09
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 117.59
+}
+},
+"size": 100
+},
+"parallel_range4|100|1": {
+"instance": 1,
+"map": "parallel_range4",
+"published_best": 672,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.54
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 672,
+"success": 1,
+"time": 108.09
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.51
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.29
+}
+},
+"size": 100
+},
+"parallel_range4|100|10": {
+"instance": 10,
+"map": "parallel_range4",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.89
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.89
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.84
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.36
+}
+},
+"size": 100
+},
+"parallel_range4|100|11": {
+"instance": 11,
+"map": "parallel_range4",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.74
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.72
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.67
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 64.92
+}
+},
+"size": 100
+},
+"parallel_range4|100|12": {
+"instance": 12,
+"map": "parallel_range4",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.66
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.61
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.63
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.15
+}
+},
+"size": 100
+},
+"parallel_range4|100|13": {
+"instance": 13,
+"map": "parallel_range4",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.83
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.82
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.83
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.24
+}
+},
+"size": 100
+},
+"parallel_range4|100|14": {
+"instance": 14,
+"map": "parallel_range4",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.78
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.64
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.61
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.27
+}
+},
+"size": 100
+},
+"parallel_range4|100|15": {
+"instance": 15,
+"map": "parallel_range4",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.98
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.72
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.74
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.73
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.5
+}
+},
+"size": 100
+},
+"parallel_range4|100|16": {
+"instance": 16,
+"map": "parallel_range4",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.98
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.75
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.76
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.73
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.19
+}
+},
+"size": 100
+},
+"parallel_range4|100|17": {
+"instance": 17,
+"map": "parallel_range4",
+"published_best": 416,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 416,
+"success": 1,
+"time": 111.53
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.82
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 416,
+"success": 1,
+"time": 111.38
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.42
+}
+},
+"size": 100
+},
+"parallel_range4|100|18": {
+"instance": 18,
+"map": "parallel_range4",
+"published_best": 402,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 402,
+"success": 1,
+"time": 92.95
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.59
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 402,
+"success": 1,
+"time": 93.89
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.92
+}
+},
+"size": 100
+},
+"parallel_range4|100|19": {
+"instance": 19,
+"map": "parallel_range4",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.74
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.49
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.66
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.54
+}
+},
+"size": 100
+},
+"parallel_range4|100|2": {
+"instance": 2,
+"map": "parallel_range4",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.76
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.6
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.76
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.43
+}
+},
+"size": 100
+},
+"parallel_range4|100|3": {
+"instance": 3,
+"map": "parallel_range4",
+"published_best": 267,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 267,
+"success": 1,
+"time": 74.53
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 267,
+"success": 1,
+"time": 67.72
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 267,
+"success": 1,
+"time": 75.3
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.91
+}
+},
+"size": 100
+},
+"parallel_range4|100|4": {
+"instance": 4,
+"map": "parallel_range4",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.8
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.8
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.8
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.33
+}
+},
+"size": 100
+},
+"parallel_range4|100|5": {
+"instance": 5,
+"map": "parallel_range4",
+"published_best": 360,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 360,
+"success": 1,
+"time": 48.06
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 360,
+"success": 1,
+"time": 43.81
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 360,
+"success": 1,
+"time": 47.81
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.14
+}
+},
+"size": 100
+},
+"parallel_range4|100|6": {
+"instance": 6,
+"map": "parallel_range4",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.76
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.73
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.71
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.38
+}
+},
+"size": 100
+},
+"parallel_range4|100|7": {
+"instance": 7,
+"map": "parallel_range4",
+"published_best": 349,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 349,
+"success": 1,
+"time": 58.49
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.73
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 349,
+"success": 1,
+"time": 59.09
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.25
+}
+},
+"size": 100
+},
+"parallel_range4|100|8": {
+"instance": 8,
+"map": "parallel_range4",
+"published_best": 306,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.67
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 306,
+"success": 1,
+"time": 36.99
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.54
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.28
+}
+},
+"size": 100
+},
+"parallel_range4|100|9": {
+"instance": 9,
+"map": "parallel_range4",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.72
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.67
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.64
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.34
+}
+},
+"size": 100
+},
+"parallel_range4|50|0": {
+"instance": 0,
+"map": "parallel_range4",
+"published_best": 947,
+"published_solver": "CODM_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 1490,
+"success": 1,
+"time": 42.7
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 1490,
+"success": 1,
+"time": 39.88
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 947,
+"success": 1,
+"time": 23.18
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 110.9
+}
+},
+"size": 50
+},
+"parallel_range4|50|1": {
+"instance": 1,
+"map": "parallel_range4",
+"published_best": 262,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.98
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 262,
+"success": 1,
+"time": 6.12
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 262,
+"success": 1,
+"time": 5.68
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 262,
+"success": 1,
+"time": 6.02
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 109.37
+}
+},
+"size": 50
+},
+"parallel_range4|50|10": {
+"instance": 10,
+"map": "parallel_range4",
+"published_best": 175,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 175,
+"success": 1,
+"time": 4.26
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 175,
+"success": 1,
+"time": 3.96
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 175,
+"success": 1,
+"time": 4.2
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 95.42
+}
+},
+"size": 50
+},
+"parallel_range4|50|11": {
+"instance": 11,
+"map": "parallel_range4",
+"published_best": 131,
+"published_solver": "CCASTAR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 131,
+"success": 1,
+"time": 46.59
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 164,
+"success": 1,
+"time": 4.84
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 164,
+"success": 1,
+"time": 4.49
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 164,
+"success": 1,
+"time": 4.67
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 69.56
+}
+},
+"size": 50
+},
+"parallel_range4|50|12": {
+"instance": 12,
+"map": "parallel_range4",
+"published_best": 297,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 545,
+"success": 1,
+"time": 19.24
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 297,
+"success": 1,
+"time": 5.74
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 587,
+"success": 1,
+"time": 19.09
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.16
+}
+},
+"size": 50
+},
+"parallel_range4|50|13": {
+"instance": 13,
+"map": "parallel_range4",
+"published_best": 173,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 173,
+"success": 1,
+"time": 6.62
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 173,
+"success": 1,
+"time": 6.23
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 173,
+"success": 1,
+"time": 6.5
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 88.09
+}
+},
+"size": 50
+},
+"parallel_range4|50|14": {
+"instance": 14,
+"map": "parallel_range4",
+"published_best": 198,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 198,
+"success": 1,
+"time": 4.7
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 1106,
+"success": 1,
+"time": 31.18
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 198,
+"success": 1,
+"time": 4.66
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.27
+}
+},
+"size": 50
+},
+"parallel_range4|50|15": {
+"instance": 15,
+"map": "parallel_range4",
+"published_best": 1567,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 2137,
+"success": 1,
+"time": 86.22
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 1567,
+"success": 1,
+"time": 77.78
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 2957,
+"success": 1,
+"time": 110.32
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.19
+}
+},
+"size": 50
+},
+"parallel_range4|50|16": {
+"instance": 16,
+"map": "parallel_range4",
+"published_best": 116,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 116,
+"success": 1,
+"time": 6.42
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 116,
+"success": 1,
+"time": 5.98
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 116,
+"success": 1,
+"time": 6.38
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 97.2
+}
+},
+"size": 50
+},
+"parallel_range4|50|17": {
+"instance": 17,
+"map": "parallel_range4",
+"published_best": 253,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 253,
+"success": 1,
+"time": 5.98
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 553,
+"success": 1,
+"time": 13.56
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 253,
+"success": 1,
+"time": 5.88
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.22
+}
+},
+"size": 50
+},
+"parallel_range4|50|18": {
+"instance": 18,
+"map": "parallel_range4",
+"published_best": 141,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 219,
+"success": 1,
+"time": 105.45
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 442,
+"success": 1,
+"time": 13.56
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 141,
+"success": 1,
+"time": 3.28
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 442,
+"success": 1,
+"time": 13.51
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 113.0
+}
+},
+"size": 50
+},
+"parallel_range4|50|19": {
+"instance": 19,
+"map": "parallel_range4",
+"published_best": 308,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 936,
+"success": 1,
+"time": 26.74
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 308,
+"success": 1,
+"time": 6.28
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 912,
+"success": 1,
+"time": 26.45
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 105.54
+}
+},
+"size": 50
+},
+"parallel_range4|50|2": {
+"instance": 2,
+"map": "parallel_range4",
+"published_best": 229,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 229,
+"success": 1,
+"time": 11.86
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 508,
+"success": 1,
+"time": 21.89
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 229,
+"success": 1,
+"time": 5.59
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.1
+}
+},
+"size": 50
+},
+"parallel_range4|50|3": {
+"instance": 3,
+"map": "parallel_range4",
+"published_best": 776,
+"published_solver": "CODM_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.98
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.92
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.91
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 776,
+"success": 1,
+"time": 18.55
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.19
+}
+},
+"size": 50
+},
+"parallel_range4|50|4": {
+"instance": 4,
+"map": "parallel_range4",
+"published_best": 155,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 155,
+"success": 1,
+"time": 3.76
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 155,
+"success": 1,
+"time": 3.5
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 155,
+"success": 1,
+"time": 3.72
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.11
+}
+},
+"size": 50
+},
+"parallel_range4|50|5": {
+"instance": 5,
+"map": "parallel_range4",
+"published_best": 238,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 1038,
+"success": 1,
+"time": 41.54
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 238,
+"success": 1,
+"time": 5.95
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 1006,
+"success": 1,
+"time": 41.56
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.09
+}
+},
+"size": 50
+},
+"parallel_range4|50|6": {
+"instance": 6,
+"map": "parallel_range4",
+"published_best": 188,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 1120,
+"success": 1,
+"time": 86.01
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 188,
+"success": 1,
+"time": 3.63
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 883,
+"success": 1,
+"time": 54.59
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 106.03
+}
+},
+"size": 50
+},
+"parallel_range4|50|7": {
+"instance": 7,
+"map": "parallel_range4",
+"published_best": 265,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.98
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 265,
+"success": 1,
+"time": 7.04
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 265,
+"success": 1,
+"time": 6.65
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 265,
+"success": 1,
+"time": 6.93
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.15
+}
+},
+"size": 50
+},
+"parallel_range4|50|8": {
+"instance": 8,
+"map": "parallel_range4",
+"published_best": 372,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 372,
+"success": 1,
+"time": 10.96
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 374,
+"success": 1,
+"time": 9.58
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 372,
+"success": 1,
+"time": 11.16
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 90.84
+}
+},
+"size": 50
+},
+"parallel_range4|50|9": {
+"instance": 9,
+"map": "parallel_range4",
+"published_best": 686,
+"published_solver": "CODM_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 693,
+"success": 1,
+"time": 29.6
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 693,
+"success": 1,
+"time": 27.77
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 686,
+"success": 1,
+"time": 27.77
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.19
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|100|0": {
+"instance": 0,
+"map": "pyramid_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.98
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.74
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.74
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.72
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.63
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|1": {
+"instance": 1,
+"map": "pyramid_range3_3d",
+"published_best": 388,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 120.0
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 388,
+"success": 1,
+"time": 109.85
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 388,
+"success": 1,
+"time": 97.96
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 388,
+"success": 1,
+"time": 108.44
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.33
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|10": {
+"instance": 10,
+"map": "pyramid_range3_3d",
+"published_best": 140,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.98
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 140,
+"success": 1,
+"time": 33.36
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.83
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 140,
+"success": 1,
+"time": 32.92
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.59
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|11": {
+"instance": 11,
+"map": "pyramid_range3_3d",
+"published_best": 113,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.82
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 113,
+"success": 1,
+"time": 81.62
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.82
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 52.31
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|12": {
+"instance": 12,
+"map": "pyramid_range3_3d",
+"published_best": 174,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 174,
+"success": 1,
+"time": 33.48
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 451,
+"success": 1,
+"time": 104.35
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 174,
+"success": 1,
+"time": 33.5
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.48
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|13": {
+"instance": 13,
+"map": "pyramid_range3_3d",
+"published_best": 232,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 232,
+"success": 1,
+"time": 59.25
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.79
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 232,
+"success": 1,
+"time": 58.99
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.55
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|14": {
+"instance": 14,
+"map": "pyramid_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.86
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.8
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.87
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.64
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|15": {
+"instance": 15,
+"map": "pyramid_range3_3d",
+"published_best": 267,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.79
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 267,
+"success": 1,
+"time": 53.75
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.79
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.32
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|16": {
+"instance": 16,
+"map": "pyramid_range3_3d",
+"published_best": 310,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 310,
+"success": 1,
+"time": 75.9
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 310,
+"success": 1,
+"time": 67.49
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 310,
+"success": 1,
+"time": 74.44
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.5
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|17": {
+"instance": 17,
+"map": "pyramid_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.86
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.84
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.86
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.63
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|18": {
+"instance": 18,
+"map": "pyramid_range3_3d",
+"published_best": 420,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 420,
+"success": 1,
+"time": 104.28
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.8
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 420,
+"success": 1,
+"time": 102.97
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.5
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|19": {
+"instance": 19,
+"map": "pyramid_range3_3d",
+"published_best": 198,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.98
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.9
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 198,
+"success": 1,
+"time": 39.92
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.91
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.52
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|2": {
+"instance": 2,
+"map": "pyramid_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.77
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.78
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.75
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.5
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|3": {
+"instance": 3,
+"map": "pyramid_range3_3d",
+"published_best": 230,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.88
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 230,
+"success": 1,
+"time": 51.08
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.88
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 113.56
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|4": {
+"instance": 4,
+"map": "pyramid_range3_3d",
+"published_best": 476,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 476,
+"success": 1,
+"time": 98.85
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.86
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 476,
+"success": 1,
+"time": 98.27
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.46
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|5": {
+"instance": 5,
+"map": "pyramid_range3_3d",
+"published_best": 161,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 226,
+"success": 1,
+"time": 57.08
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 161,
+"success": 1,
+"time": 51.93
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 226,
+"success": 1,
+"time": 55.41
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.38
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|6": {
+"instance": 6,
+"map": "pyramid_range3_3d",
+"published_best": 235,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.85
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 235,
+"success": 1,
+"time": 87.06
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.84
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.61
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|7": {
+"instance": 7,
+"map": "pyramid_range3_3d",
+"published_best": 172,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 172,
+"success": 1,
+"time": 51.82
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 172,
+"success": 1,
+"time": 45.98
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 172,
+"success": 1,
+"time": 51.21
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.49
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|8": {
+"instance": 8,
+"map": "pyramid_range3_3d",
+"published_best": 331,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.79
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 331,
+"success": 1,
+"time": 88.73
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.76
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.31
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|100|9": {
+"instance": 9,
+"map": "pyramid_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.76
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.76
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.74
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.34
+}
+},
+"size": 100
+},
+"pyramid_range3_3d|50|0": {
+"instance": 0,
+"map": "pyramid_range3_3d",
+"published_best": 227,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 227,
+"success": 1,
+"time": 11.51
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 489,
+"success": 1,
+"time": 35.52
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 227,
+"success": 1,
+"time": 11.25
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.3
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|1": {
+"instance": 1,
+"map": "pyramid_range3_3d",
+"published_best": 210,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 210,
+"success": 1,
+"time": 10.29
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 210,
+"success": 1,
+"time": 9.37
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 210,
+"success": 1,
+"time": 9.95
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|10": {
+"instance": 10,
+"map": "pyramid_range3_3d",
+"published_best": 320,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 320,
+"success": 1,
+"time": 12.32
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 320,
+"success": 1,
+"time": 11.31
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 320,
+"success": 1,
+"time": 12.18
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.35
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|11": {
+"instance": 11,
+"map": "pyramid_range3_3d",
+"published_best": 103,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 103,
+"success": 1,
+"time": 6.0
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 103,
+"success": 1,
+"time": 5.6
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 103,
+"success": 1,
+"time": 5.87
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.44
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|12": {
+"instance": 12,
+"map": "pyramid_range3_3d",
+"published_best": 208,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 216,
+"success": 1,
+"time": 12.53
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 208,
+"success": 1,
+"time": 8.47
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 216,
+"success": 1,
+"time": 26.3
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.31
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|13": {
+"instance": 13,
+"map": "pyramid_range3_3d",
+"published_best": 88,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.98
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 106,
+"success": 1,
+"time": 6.73
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 88,
+"success": 1,
+"time": 5.54
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 106,
+"success": 1,
+"time": 6.71
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.24
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|14": {
+"instance": 14,
+"map": "pyramid_range3_3d",
+"published_best": 134,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 134,
+"success": 1,
+"time": 7.56
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 291,
+"success": 1,
+"time": 16.15
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 134,
+"success": 1,
+"time": 7.38
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 109.94
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|15": {
+"instance": 15,
+"map": "pyramid_range3_3d",
+"published_best": 168,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 206,
+"success": 1,
+"time": 11.79
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 168,
+"success": 1,
+"time": 9.52
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 206,
+"success": 1,
+"time": 11.64
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.43
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|16": {
+"instance": 16,
+"map": "pyramid_range3_3d",
+"published_best": 344,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 344,
+"success": 1,
+"time": 23.33
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 344,
+"success": 1,
+"time": 22.14
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 344,
+"success": 1,
+"time": 23.85
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.19
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|17": {
+"instance": 17,
+"map": "pyramid_range3_3d",
+"published_best": 179,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 179,
+"success": 1,
+"time": 7.07
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 498,
+"success": 1,
+"time": 27.32
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 179,
+"success": 1,
+"time": 6.93
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.13
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|18": {
+"instance": 18,
+"map": "pyramid_range3_3d",
+"published_best": 446,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.98
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 474,
+"success": 1,
+"time": 19.16
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 446,
+"success": 1,
+"time": 9.56
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 474,
+"success": 1,
+"time": 18.99
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.45
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|19": {
+"instance": 19,
+"map": "pyramid_range3_3d",
+"published_best": 181,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 181,
+"success": 1,
+"time": 9.59
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 181,
+"success": 1,
+"time": 8.8
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 181,
+"success": 1,
+"time": 9.4
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.16
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|2": {
+"instance": 2,
+"map": "pyramid_range3_3d",
+"published_best": 205,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 205,
+"success": 1,
+"time": 12.56
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 205,
+"success": 1,
+"time": 11.56
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 205,
+"success": 1,
+"time": 12.06
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.35
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|3": {
+"instance": 3,
+"map": "pyramid_range3_3d",
+"published_best": 100,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 141,
+"success": 1,
+"time": 6.4
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 100,
+"success": 1,
+"time": 4.97
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 141,
+"success": 1,
+"time": 6.22
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 104.97
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|4": {
+"instance": 4,
+"map": "pyramid_range3_3d",
+"published_best": 53,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 161,
+"success": 1,
+"time": 90.39
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 53,
+"success": 1,
+"time": 2.65
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 53,
+"success": 1,
+"time": 2.47
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 53,
+"success": 1,
+"time": 2.47
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.26
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|5": {
+"instance": 5,
+"map": "pyramid_range3_3d",
+"published_best": 570,
+"published_solver": "CODM_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.88
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.88
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 570,
+"success": 1,
+"time": 29.65
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.51
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|6": {
+"instance": 6,
+"map": "pyramid_range3_3d",
+"published_best": 504,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 504,
+"success": 1,
+"time": 25.33
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 504,
+"success": 1,
+"time": 23.55
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 508,
+"success": 1,
+"time": 25.11
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.28
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|7": {
+"instance": 7,
+"map": "pyramid_range3_3d",
+"published_best": 108,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.99
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 108,
+"success": 1,
+"time": 24.69
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 108,
+"success": 1,
+"time": 22.91
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 108,
+"success": 1,
+"time": 24.57
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.23
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|8": {
+"instance": 8,
+"map": "pyramid_range3_3d",
+"published_best": 104,
+"published_solver": "CCASTAR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 104,
+"success": 1,
+"time": 99.26
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.87
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 533,
+"success": 1,
+"time": 114.11
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 587,
+"success": 1,
+"time": 65.19
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 116.85
+}
+},
+"size": 50
+},
+"pyramid_range3_3d|50|9": {
+"instance": 9,
+"map": "pyramid_range3_3d",
+"published_best": 519,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 519,
+"success": 1,
+"time": 91.02
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.84
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 605,
+"success": 1,
+"time": 38.01
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.48
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|100|0": {
+"instance": 0,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.56
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.3
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.52
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.45
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|1": {
+"instance": 1,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.99
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.93
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.95
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.45
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|10": {
+"instance": 10,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.84
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.85
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.8
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.48
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|11": {
+"instance": 11,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.86
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.82
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.19
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.48
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|12": {
+"instance": 12,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.37
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.19
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.38
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.37
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|13": {
+"instance": 13,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.04
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.08
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.03
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.45
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|14": {
+"instance": 14,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.74
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.76
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.78
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.45
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|15": {
+"instance": 15,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.29
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.3
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.24
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.49
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|16": {
+"instance": 16,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.79
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.77
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.78
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.39
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|17": {
+"instance": 17,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.68
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.92
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.72
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.43
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|18": {
+"instance": 18,
+"map": "small_obstacles_range3_3d",
+"published_best": 281,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.94
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 281,
+"success": 1,
+"time": 103.95
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.65
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 281,
+"success": 1,
+"time": 100.04
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.43
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|19": {
+"instance": 19,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.54
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.46
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.46
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.43
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|2": {
+"instance": 2,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.65
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.6
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.63
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.41
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|3": {
+"instance": 3,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.68
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.55
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.65
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.36
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|4": {
+"instance": 4,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.35
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.82
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.33
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.38
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|5": {
+"instance": 5,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.59
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.53
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.54
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.52
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|6": {
+"instance": 6,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.03
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.78
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.94
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.49
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|7": {
+"instance": 7,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.97
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.93
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.91
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.45
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|8": {
+"instance": 8,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.06
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.21
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.01
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.53
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|100|9": {
+"instance": 9,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.73
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.73
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.68
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.44
+}
+},
+"size": 100
+},
+"small_obstacles_range3_3d|50|0": {
+"instance": 0,
+"map": "small_obstacles_range3_3d",
+"published_best": 80,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 80,
+"success": 1,
+"time": 15.44
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.24
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 80,
+"success": 1,
+"time": 12.51
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.42
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|1": {
+"instance": 1,
+"map": "small_obstacles_range3_3d",
+"published_best": 262,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 262,
+"success": 1,
+"time": 32.72
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 262,
+"success": 1,
+"time": 30.17
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 262,
+"success": 1,
+"time": 29.72
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.38
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|10": {
+"instance": 10,
+"map": "small_obstacles_range3_3d",
+"published_best": 505,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 505,
+"success": 1,
+"time": 84.47
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.9
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 577,
+"success": 1,
+"time": 79.9
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.3
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|11": {
+"instance": 11,
+"map": "small_obstacles_range3_3d",
+"published_best": 339,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 339,
+"success": 1,
+"time": 44.08
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 339,
+"success": 1,
+"time": 40.24
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 339,
+"success": 1,
+"time": 40.35
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.2
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|12": {
+"instance": 12,
+"map": "small_obstacles_range3_3d",
+"published_best": 127,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 127,
+"success": 1,
+"time": 25.64
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 127,
+"success": 1,
+"time": 23.55
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 127,
+"success": 1,
+"time": 22.34
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.44
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|13": {
+"instance": 13,
+"map": "small_obstacles_range3_3d",
+"published_best": 520,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.08
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 520,
+"success": 1,
+"time": 110.34
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.08
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.37
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|14": {
+"instance": 14,
+"map": "small_obstacles_range3_3d",
+"published_best": 334,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 334,
+"success": 1,
+"time": 34.6
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 334,
+"success": 1,
+"time": 31.86
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 334,
+"success": 1,
+"time": 31.36
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.4
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|15": {
+"instance": 15,
+"map": "small_obstacles_range3_3d",
+"published_best": 302,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 302,
+"success": 1,
+"time": 52.45
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 312,
+"success": 1,
+"time": 30.71
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 302,
+"success": 1,
+"time": 48.66
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.37
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|16": {
+"instance": 16,
+"map": "small_obstacles_range3_3d",
+"published_best": 497,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 513,
+"success": 1,
+"time": 91.76
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 497,
+"success": 1,
+"time": 74.23
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 606,
+"success": 1,
+"time": 55.12
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.38
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|17": {
+"instance": 17,
+"map": "small_obstacles_range3_3d",
+"published_best": 667,
+"published_solver": "CODM_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.08
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.1
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 667,
+"success": 1,
+"time": 115.13
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.4
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|18": {
+"instance": 18,
+"map": "small_obstacles_range3_3d",
+"published_best": 148,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 148,
+"success": 1,
+"time": 24.86
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 148,
+"success": 1,
+"time": 22.97
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 148,
+"success": 1,
+"time": 21.43
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.29
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|19": {
+"instance": 19,
+"map": "small_obstacles_range3_3d",
+"published_best": 366,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.97
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 366,
+"success": 1,
+"time": 35.56
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.62
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 366,
+"success": 1,
+"time": 31.92
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.26
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|2": {
+"instance": 2,
+"map": "small_obstacles_range3_3d",
+"published_best": 538,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 540,
+"success": 1,
+"time": 63.27
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 538,
+"success": 1,
+"time": 105.68
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 748,
+"success": 1,
+"time": 26.43
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.35
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|3": {
+"instance": 3,
+"map": "small_obstacles_range3_3d",
+"published_best": 61,
+"published_solver": "CCASTAR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 61,
+"success": 1,
+"time": 118.07
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.82
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.09
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.74
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.33
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|4": {
+"instance": 4,
+"map": "small_obstacles_range3_3d",
+"published_best": 314,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 314,
+"success": 1,
+"time": 14.06
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 427,
+"success": 1,
+"time": 50.82
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 314,
+"success": 1,
+"time": 10.66
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.34
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|5": {
+"instance": 5,
+"map": "small_obstacles_range3_3d",
+"published_best": 522,
+"published_solver": "CODM-BIDIR_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.94
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 522,
+"success": 1,
+"time": 26.89
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 522,
+"success": 1,
+"time": 24.97
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 549,
+"success": 1,
+"time": 25.05
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.17
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|6": {
+"instance": 6,
+"map": "small_obstacles_range3_3d",
+"published_best": 270,
+"published_solver": "CODM-OPT_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 373,
+"success": 1,
+"time": 23.56
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 270,
+"success": 1,
+"time": 31.13
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 373,
+"success": 1,
+"time": 20.16
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.38
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|7": {
+"instance": 7,
+"map": "small_obstacles_range3_3d",
+"published_best": 676,
+"published_solver": "CODM_SWAPPING_logs",
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.96
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 771,
+"success": 1,
+"time": 115.39
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.01
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 676,
+"success": 1,
+"time": 79.42
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.36
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|8": {
+"instance": 8,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.02
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.9
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.89
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.22
+}
+},
+"size": 50
+},
+"small_obstacles_range3_3d|50|9": {
+"instance": 9,
+"map": "small_obstacles_range3_3d",
+"published_best": null,
+"published_solver": null,
+"runs": {
+"CCASTAR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.95
+},
+"CODM-BIDIR_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.67
+},
+"CODM-OPT_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.68
+},
+"CODM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 118.62
+},
+"ODRM_SWAPPING_logs": {
+"longest_path": 0,
+"success": 0,
+"time": 119.38
+}
+},
+"size": 50
+}
+}

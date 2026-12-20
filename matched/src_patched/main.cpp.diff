@@ -1,0 +1,11 @@
+--- <SCP_ROOT>/third_party/codm_star/src/main.cpp	2026-12-19 07:14:37
++++ src_patched/main.cpp	2026-12-19 07:35:57
+@@ -258,6 +258,8 @@
+     std::cout << "Time: " << ((double)(clock() - start_time) / CLOCKS_PER_SEC) << "s\n"
+               << "Longest path: " << get_longest_path_size(result) << "\n"
+               << "Execution found!\n" << std::flush; // If the algorithm finishes, an execution is found.
++    // MATCHED patch (output only, after the timing line): print the execution to stdout so it can be validated.
++    std::cout << "EXECUTION: " << get_execution_string(result) << "\n" << std::flush;
+ 
+   } catch (const error &ex) {
+     std::cerr << ex.what() << '\n';

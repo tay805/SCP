@@ -1,0 +1,15 @@
+# compiled programs and build folders
+shorten/fast_frozen
+shorten/fast
+shorten/fast_dev2
+shorten/shorten
+shorten/shorten_v1_bin
+matched/build_*/
+matched/rand_shim/selftest
+matched/rand_shim/selftest10
+third_party/boost_*/
+# stored plans (published separately, see README)
+out/*_plans/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,90 @@
+duplicate rows: 0
+[main_c60] runs 240 status {'solved': 159, 'crash': 2, 'cpu_cap': 79} | solved but not validated: [] | invalid plans (counted as failures): []
+[main_c60] crashes (counted as failures): [('offices_range1', 0, 'CODM', -11, 15.61), ('offices_range1', 4, 'CODM', -11, 9.99)]
+[main_c60] memory/wall kills: []
+[main_c600] runs 240 status {'solved': 224, 'crash': 4, 'cpu_cap': 12} | solved but not validated: [] | invalid plans (counted as failures): []
+[main_c600] crashes (counted as failures): [('offices_range1', 0, 'CODM', -11, 16.65), ('offices_range1', 4, 'CODM', -11, 10.09), ('offices_range1', 8, 'CODM', -11, 65.3), ('offices_range1', 16, 'CODM', -11, 124.66)]
+[main_c600] memory/wall kills: []
+[shim_c60] no rows
+[shim_c600] no rows
+
+Label: their solvers, commit ba95b94, built (-O2, output-only main.cpp patch) and run on our machine (arm64 macOS, 5 at a time).
+Step 0 caveat (stated with every result): on 87 runs solved both here and in the public logs, 0 had the same plan length (ours shorter 37, longer 50).
+
+=== M1: F (cap 600 s) / theirs (main_c600) <= 0.5 on >= 3 of 4 maps (paired median over instances where both exist) ===
+M1 offices_range1: paired median 0.323 over 20 pairs -> met
+M1 parallel_range4: paired median 0.206 over 13 pairs -> met
+M1 pyramid_range3_3d: paired median 0.109 over 20 pairs -> met
+M1 small_obstacles_range3_3d: paired median 0.107 over 19 pairs -> met
+M1: 4/4 -> HOLDS
+
+=== M2: F (cap 60 s) / theirs (main_c60) <= 0.7 on >= 3 of 4 maps (paired median over instances where both exist) ===
+M2 offices_range1: paired median 0.365 over 18 pairs -> met
+M2 parallel_range4: paired median 0.209 over 13 pairs -> met
+M2 pyramid_range3_3d: paired median 0.112 over 19 pairs -> met
+M2 small_obstacles_range3_3d: paired median 0.198 over 7 pairs -> met
+M2: 4/4 -> HOLDS
+
+VERDICT: MATCHED CONFIRMED
+
+=== Report only: per-map tables (F rows from revive_results.jsonl, seed 0; theirs = best valid of the three solvers here) ===
+
+--- cap 600 ---
+offices_range1              F solved 20 | theirs solved 20 | both 20 | F only [] | theirs only []
+                            median makespan F 196.5 vs theirs 570.0 | paired F/theirs 0.323 | F shorter 19/20 (equal 0) | Wilcoxon exact two-sided p 9.54e-06 (n nonzero 20)
+                            CPU median: F 600.0 s (+ B0 0.5 s) | their best solver 9.6 s | best solver counts {'CODM': 4, 'CODM-BIDIR': 7, 'CODM-OPT': 9}
+parallel_range4             F solved 13 | theirs solved 20 | both 13 | F only [] | theirs only [3, 5, 7, 9, 10, 15, 19]
+                            median makespan F 60 vs theirs 234 | paired F/theirs 0.206 | F shorter 13/13 (equal 0) | Wilcoxon exact two-sided p 0.000244 (n nonzero 13)
+                            CPU median: F 5.7 s (+ B0 0.1 s) | their best solver 19.1 s | best solver counts {'CODM': 8, 'CODM-BIDIR': 5, 'CODM-OPT': 7}
+pyramid_range3_3d           F solved 20 | theirs solved 20 | both 20 | F only [] | theirs only []
+                            median makespan F 33.5 vs theirs 260.5 | paired F/theirs 0.109 | F shorter 20/20 (equal 0) | Wilcoxon exact two-sided p 1.91e-06 (n nonzero 20)
+                            CPU median: F 0.5 s (+ B0 0.2 s) | their best solver 27.0 s | best solver counts {'CODM': 17, 'CODM-BIDIR': 1, 'CODM-OPT': 2}
+small_obstacles_range3_3d   F solved 19 | theirs solved 20 | both 19 | F only [] | theirs only [7]
+                            median makespan F 60 vs theirs 504 | paired F/theirs 0.107 | F shorter 19/19 (equal 0) | Wilcoxon exact two-sided p 3.81e-06 (n nonzero 19)
+                            CPU median: F 2.8 s (+ B0 0.6 s) | their best solver 121.2 s | best solver counts {'CODM': 6, 'CODM-BIDIR': 6, 'CODM-OPT': 8}
+
+--- cap 60 ---
+offices_range1              F solved 20 | theirs solved 18 | both 18 | F only [8, 14] | theirs only []
+                            median makespan F 199.5 vs theirs 532.0 | paired F/theirs 0.365 | F shorter 17/18 (equal 0) | Wilcoxon exact two-sided p 0.000107 (n nonzero 18)
+                            CPU median: F 60.0 s (+ B0 0.5 s) | their best solver 7.3 s | best solver counts {'CODM': 4, 'CODM-BIDIR': 7, 'CODM-OPT': 7}
+parallel_range4             F solved 13 | theirs solved 18 | both 13 | F only [] | theirs only [5, 7, 9, 15, 19]
+                            median makespan F 60 vs theirs 234 | paired F/theirs 0.209 | F shorter 13/13 (equal 0) | Wilcoxon exact two-sided p 0.000244 (n nonzero 13)
+                            CPU median: F 7.2 s (+ B0 0.2 s) | their best solver 12.6 s | best solver counts {'CODM': 9, 'CODM-BIDIR': 3, 'CODM-OPT': 6}
+pyramid_range3_3d           F solved 20 | theirs solved 19 | both 19 | F only [9] | theirs only []
+                            median makespan F 33 vs theirs 256 | paired F/theirs 0.112 | F shorter 19/19 (equal 0) | Wilcoxon exact two-sided p 3.81e-06 (n nonzero 19)
+                            CPU median: F 0.6 s (+ B0 0.2 s) | their best solver 21.8 s | best solver counts {'CODM': 17, 'CODM-BIDIR': 0, 'CODM-OPT': 2}
+small_obstacles_range3_3d   F solved 19 | theirs solved  7 | both  7 | F only [1, 2, 3, 5, 8, 10, 11, 12, 13, 15, 18, 19] | theirs only []
+                            median makespan F 68 vs theirs 234 | paired F/theirs 0.198 | F shorter 7/7 (equal 0) | Wilcoxon exact two-sided p 0.0156 (n nonzero 7)
+                            CPU median: F 3.0 s (+ B0 0.7 s) | their best solver 27.9 s | best solver counts {'CODM': 2, 'CODM-BIDIR': 0, 'CODM-OPT': 5}
+
+=== Report only: per solver, solved (valid) / crash / cap hit, median CPU of solved runs, cap 60 vs 600 ===
+offices_range1              CODM        | c60: solved 13 crash 2 cap  5 cpu 10.9 | c600: solved 15 crash 4 cap  1 cpu 11.3 | solved at both caps 13, same makespan 13
+offices_range1              CODM-BIDIR  | c60: solved 15 crash 0 cap  5 cpu 10.3 | c600: solved 18 crash 0 cap  2 cpu 13.9 | solved at both caps 15, same makespan 15
+offices_range1              CODM-OPT    | c60: solved 18 crash 0 cap  2 cpu 10.9 | c600: solved 20 crash 0 cap  0 cpu 12.9 | solved at both caps 18, same makespan 18
+offices_range1              best-of-three: solved at 60 18, at 600 20; median best at 60 532.0, at 600 570.0; instances where 600 gives a shorter best than 60: 0
+parallel_range4             CODM        | c60: solved 16 crash 0 cap  4 cpu 12.6 | c600: solved 19 crash 0 cap  1 cpu 18.6 | solved at both caps 16, same makespan 16
+parallel_range4             CODM-BIDIR  | c60: solved 15 crash 0 cap  5 cpu 12.0 | c600: solved 20 crash 0 cap  0 cpu 24.1 | solved at both caps 15, same makespan 15
+parallel_range4             CODM-OPT    | c60: solved 17 crash 0 cap  3 cpu 17.3 | c600: solved 20 crash 0 cap  0 cpu 26.2 | solved at both caps 17, same makespan 17
+parallel_range4             best-of-three: solved at 60 18, at 600 20; median best at 60 302.0, at 600 330.0; instances where 600 gives a shorter best than 60: 1
+pyramid_range3_3d           CODM        | c60: solved 19 crash 0 cap  1 cpu 25.6 | c600: solved 20 crash 0 cap  0 cpu 27.8 | solved at both caps 19, same makespan 19
+pyramid_range3_3d           CODM-BIDIR  | c60: solved 19 crash 0 cap  1 cpu 25.8 | c600: solved 20 crash 0 cap  0 cpu 27.9 | solved at both caps 19, same makespan 19
+pyramid_range3_3d           CODM-OPT    | c60: solved 18 crash 0 cap  2 cpu 30.6 | c600: solved 20 crash 0 cap  0 cpu 32.8 | solved at both caps 18, same makespan 18
+pyramid_range3_3d           best-of-three: solved at 60 19, at 600 20; median best at 60 256, at 600 260.5; instances where 600 gives a shorter best than 60: 0
+small_obstacles_range3_3d   CODM        | c60: solved  2 crash 0 cap 18 cpu 19.1 | c600: solved 20 crash 0 cap  0 cpu 130.9 | solved at both caps 2, same makespan 2
+small_obstacles_range3_3d   CODM-BIDIR  | c60: solved  1 crash 0 cap 19 cpu 29.9 | c600: solved 15 crash 0 cap  5 cpu 136.1 | solved at both caps 1, same makespan 1
+small_obstacles_range3_3d   CODM-OPT    | c60: solved  6 crash 0 cap 14 cpu 38.8 | c600: solved 17 crash 0 cap  3 cpu 136.6 | solved at both caps 6, same makespan 6
+small_obstacles_range3_3d   best-of-three: solved at 60 7, at 600 20; median best at 60 234, at 600 505.5; instances where 600 gives a shorter best than 60: 0
+Note: their solvers usually finish far below F's cap; F runs to its cap on offices and on some instances of other maps (see CPU medians).
+
+=== Report only (Amendment 2 ii): F against the best of everything known for their solvers, per instance ===
+theirs_all = min over: this machine's valid runs (main caps 60 and 600, Step 0 at 120 s, glibc-rand runs if any) and the public logs (logged longest_path - 1; public plans are not validated by us)
+--- F cap 600 ---
+offices_range1              pairs 20 | paired median F/theirs_all 0.405 | F shorter 19/20 | Wilcoxon p 6.29e-05 | best source counts {'here': 14, 'public log': 6}
+parallel_range4             pairs 13 | paired median F/theirs_all 0.385 | F shorter 13/13 | Wilcoxon p 0.000244 | best source counts {'here': 7, 'public log': 6}
+pyramid_range3_3d           pairs 20 | paired median F/theirs_all 0.231 | F shorter 20/20 | Wilcoxon p 1.91e-06 | best source counts {'here': 7, 'public log': 13}
+small_obstacles_range3_3d   pairs 19 | paired median F/theirs_all 0.211 | F shorter 19/19 | Wilcoxon p 3.81e-06 | best source counts {'public log': 9, 'here': 10}
+--- F cap 60 ---
+offices_range1              pairs 20 | paired median F/theirs_all 0.447 | F shorter 19/20 | Wilcoxon p 8.2e-05 | best source counts {'here': 14, 'public log': 6}
+parallel_range4             pairs 13 | paired median F/theirs_all 0.385 | F shorter 13/13 | Wilcoxon p 0.000244 | best source counts {'here': 7, 'public log': 6}
+pyramid_range3_3d           pairs 20 | paired median F/theirs_all 0.231 | F shorter 20/20 | Wilcoxon p 1.91e-06 | best source counts {'here': 7, 'public log': 13}
+small_obstacles_range3_3d   pairs 19 | paired median F/theirs_all 0.211 | F shorter 19/19 | Wilcoxon p 3.81e-06 | best source counts {'public log': 9, 'here': 10}

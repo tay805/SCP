@@ -1,0 +1,12 @@
+== build_O2_patched_glibcrand: clang++ -std=c++17 -O2 + glibc_rand.o
+clang++: error: couldn't create cache file '<TMPDIR>/xcrun_db-UAHm4GNd' (errno=Operation not permitted)
+clang++: error: couldn't create cache file '<TMPDIR>/xcrun_db-Jv5b3MOv' (errno=Operation not permitted)
+b33ff8a248d35ddc071354f2ddc4c282047f9020deb3758ca863c0a87337d2f7  <SCP_ROOT>/matched/build_O2_patched_glibcrand/rcmapf_solver
+rand symbols:
+nm: error: couldn't create cache file '<TMPDIR>/xcrun_db-RO3rLdtA' (errno=Operation not permitted)
+nm: error: couldn't create cache file '<TMPDIR>/xcrun_db-drzBeJrX' (errno=Operation not permitted)
+00000001000484b4 (__TEXT,__text) external _rand
+00000001000483e8 (__TEXT,__text) external _srand
+orig build rand symbols:
+nm: error: couldn't create cache file '<TMPDIR>/xcrun_db-5w1lrm8D' (errno=Operation not permitted)
+nm: error: couldn't create cache file '<TMPDIR>/xcrun_db-UzsMjGZ7' (errno=Operation not permitted)

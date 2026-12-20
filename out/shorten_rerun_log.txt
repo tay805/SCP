@@ -1,0 +1,17 @@
+host macOS-26.0.1-arm64-arm-64bit arm workers 1
+host macOS-26.0.1-arm64-arm-64bit arm workers 1
+host macOS-26.0.1-arm64-arm-64bit arm workers 1
+host macOS-26.0.1-arm64-arm-64bit arm workers 1
+host macOS-26.0.1-arm64-arm-64bit arm workers 1
+small_obstacles_range3_3d_agents50_8 [('B0', 1793, 'ok'), ('B1', 571, 'ok'), ('B2', 30, 'ok')]
+small_obstacles_range3_3d_agents100_1 [('B0', 4202, 'ok'), ('B1', 1561, 'ok'), ('B2', 63, 'ok')]
+small_obstacles_range3_3d_agents100_14 [('B0', 3030, 'ok'), ('B1', 1541, 'ok'), ('B2', 33, 'ok')]
+small_obstacles_range3_3d_agents50_10 [('B0', 2881, 'ok'), ('B1', 632, 'ok'), ('B2', 62, 'ok')]
+small_obstacles_range3_3d_agents100_13 [('B0', 6557, 'ok'), ('B1', 1471, 'ok'), ('B2', 74, 'ok')]
+host macOS-26.0.1-arm64-arm-64bit arm workers 1
+host macOS-26.0.1-arm64-arm-64bit arm workers 1
+host macOS-26.0.1-arm64-arm-64bit arm workers 1
+small_obstacles_range3_3d_agents100_17 [('B0', 3329, 'ok'), ('B1', 1525, 'ok'), ('B2', 37, 'ok')]
+small_obstacles_range3_3d_agents100_19 [('B0', 4641, 'ok'), ('B1', 1615, 'ok'), ('B2', 52, 'ok')]
+small_obstacles_range3_3d_agents100_16 [('B0', 6163, 'ok'), ('B1', 1614, 'ok'), ('B2', 78, 'ok')]
+RERUNDONE

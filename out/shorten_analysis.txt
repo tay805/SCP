@@ -1,0 +1,101 @@
+instances with no program output in the main run: [('small_obstacles_range3_3d', 50, 8), ('small_obstacles_range3_3d', 50, 10), ('small_obstacles_range3_3d', 100, 1), ('small_obstacles_range3_3d', 100, 13), ('small_obstacles_range3_3d', 100, 14), ('small_obstacles_range3_3d', 100, 16), ('small_obstacles_range3_3d', 100, 17), ('small_obstacles_range3_3d', 100, 19)]
+replaced by re-run rows: 24 rows for 8 instances
+rows still without program output: []
+rows: 454 | B0 rows for 160 of 160 instances | missing: []
+plans with solved=1 but checker != ok: []
+B2 plans with makespan < LB (would indicate a bug): []
+checker results over all solved arm-plans: {'B0': 147, 'B1': 147, 'B2': 147}
+
+=== Per map and size: solved / median makespan / paired median ratio to published (pairs) / median ratio to LB (all solved) / median and max CPU s ===
+
+offices_range1 n=50: published available 20/20, median published 709.5, median LB 61.5
+  B0: solved 20/20  med mk 945.0  r_pub 1.454 (20 pairs)  r_LB 18.25  cpu med 0.56 max 0.62
+  B1: solved 20/20  med mk 835.5  r_pub 1.261 (20 pairs)  r_LB 14.75  cpu med 0.15 max 0.35
+  B2: solved 20/20  med mk 217.0  r_pub 0.351 (20 pairs)  r_LB 4.55  cpu med 60.04 max 60.28
+
+offices_range1 n=100: published available 1/20, median published 1718, median LB 56.5
+  B0: solved 20/20  med mk 2636.0  r_pub 1.544 (1 pairs)  r_LB 51.85  cpu med 1.71 max 1.89
+  B1: solved 20/20  med mk 2284.0  r_pub 1.318 (1 pairs)  r_LB 46.15  cpu med 4.11 max 5.38
+  B2: solved 20/20  med mk 781.5  r_pub 0.538 (1 pairs)  r_LB 13.61  cpu med 60.09 max 60.75
+
+parallel_range4 n=50: published available 20/20, median published 245.5, median LB 58.0
+  B0: solved 13/20  med mk 2237  r_pub 11.860 (13 pairs)  r_LB 43.34  cpu med 0.17 max 0.23
+  B1: solved 13/20  med mk 852  r_pub 4.769 (13 pairs)  r_LB 19.26  cpu med 1.86 max 6.76
+  B2: solved 13/20  med mk 61  r_pub 0.266 (13 pairs)  r_LB 1.17  cpu med 60.00 max 60.02
+
+parallel_range4 n=100: published available 8/20, median published 381.0, median LB 60.0
+  B0: solved 15/20  med mk 4716  r_pub 12.703 (7 pairs)  r_LB 80.23  cpu med 0.55 max 1.06
+  B1: solved 15/20  med mk 2474  r_pub 6.577 (7 pairs)  r_LB 40.74  cpu med 14.19 max 43.45
+  B2: solved 15/20  med mk 82  r_pub 0.194 (7 pairs)  r_LB 1.38  cpu med 60.03 max 60.22
+
+pyramid_range3_3d n=50: published available 20/20, median published 193.0, median LB 30.0
+  B0: solved 20/20  med mk 1249.5  r_pub 7.268 (20 pairs)  r_LB 48.15  cpu med 0.22 max 0.29
+  B1: solved 20/20  med mk 574.5  r_pub 3.049 (20 pairs)  r_LB 19.58  cpu med 0.64 max 4.53
+  B2: solved 20/20  med mk 33.5  r_pub 0.188 (20 pairs)  r_LB 1.11  cpu med 60.00 max 60.03
+
+pyramid_range3_3d n=100: published available 15/20, median published 232, median LB 33.0
+  B0: solved 20/20  med mk 3453.5  r_pub 14.299 (15 pairs)  r_LB 105.17  cpu med 0.74 max 0.99
+  B1: solved 20/20  med mk 1553.5  r_pub 6.987 (15 pairs)  r_LB 48.83  cpu med 9.45 max 25.90
+  B2: solved 20/20  med mk 43.5  r_pub 0.183 (15 pairs)  r_LB 1.26  cpu med 60.05 max 61.71
+
+small_obstacles_range3_3d n=50: published available 18/20, median published 336.5, median LB 52.5
+  B0: solved 19/20  med mk 2695  r_pub 6.863 (17 pairs)  r_LB 47.28  cpu med 0.65 max 0.77
+  B1: solved 19/20  med mk 621  r_pub 1.931 (17 pairs)  r_LB 11.71  cpu med 5.88 max 14.00
+  B2: solved 19/20  med mk 58  r_pub 0.163 (17 pairs)  r_LB 1.05  cpu med 60.00 max 60.04
+
+small_obstacles_range3_3d n=100: published available 1/20, median published 281, median LB 49.5
+  B0: solved 20/20  med mk 4399.5  r_pub 25.004 (1 pairs)  r_LB 91.58  cpu med 2.11 max 2.83
+  B1: solved 20/20  med mk 1551.0  r_pub 5.626 (1 pairs)  r_LB 31.66  cpu med 21.64 max 78.68
+  B2: solved 20/20  med mk 56.0  r_pub 0.263 (1 pairs)  r_LB 1.08  cpu med 60.00 max 60.23
+
+=== Decision rules (published makespan = logged longest_path - 0) ===
+K1 offices_range1 @50: B1 paired median ratio to published = 1.261 over 20 pairs -> <= 2.0 (triggers)
+K1 parallel_range4 @50: B1 paired median ratio to published = 4.769 over 13 pairs -> does not trigger
+K1 pyramid_range3_3d @50: B1 paired median ratio to published = 3.049 over 20 pairs -> does not trigger
+K1 small_obstacles_range3_3d @50: B1 paired median ratio to published = 1.931 over 17 pairs -> <= 2.0 (triggers)
+K1: 2/4 maps trigger (needs >= 3) -> K1 does not fire
+K2 offices_range1 @100: B0-solved 20 (B1/B2 missing or failed check on 0); median cut (B1-B2)/B1 = 0.670 [min 0.363, max 0.863] -> >= 0.30
+K2 parallel_range4 @100: B0-solved 15 (B1/B2 missing or failed check on 0); median cut (B1-B2)/B1 = 0.967 [min 0.191, max 0.976] -> >= 0.30
+K2 pyramid_range3_3d @100: B0-solved 20 (B1/B2 missing or failed check on 0); median cut (B1-B2)/B1 = 0.973 [min 0.966, max 0.981] -> >= 0.30
+K2 small_obstacles_range3_3d @100: B0-solved 20 (B1/B2 missing or failed check on 0); median cut (B1-B2)/B1 = 0.962 [min 0.941, max 0.979] -> >= 0.30
+K2: 0/4 maps below 0.30 (fires at >= 2) -> K2 does not fire
+PASS-cond offices_range1 @50: pairs 20, B2 median ratio 0.351 vs 0.7 x B1 median ratio 0.883 (B1 1.261) -> met
+PASS-cond parallel_range4 @50: pairs 13, B2 median ratio 0.266 vs 0.7 x B1 median ratio 3.338 (B1 4.769) -> met
+PASS-cond pyramid_range3_3d @50: pairs 20, B2 median ratio 0.188 vs 0.7 x B1 median ratio 2.134 (B1 3.049) -> met
+PASS-cond small_obstacles_range3_3d @50: pairs 17, B2 median ratio 0.163 vs 0.7 x B1 median ratio 1.352 (B1 1.931) -> met
+PASS condition: 4/4 maps (needs >= 3)
+VERDICT: PASS
+
+=== Decision rules (published makespan = logged longest_path - 1) ===
+K1 offices_range1 @50: B1 paired median ratio to published = 1.264 over 20 pairs -> <= 2.0 (triggers)
+K1 parallel_range4 @50: B1 paired median ratio to published = 4.789 over 13 pairs -> does not trigger
+K1 pyramid_range3_3d @50: B1 paired median ratio to published = 3.065 over 20 pairs -> does not trigger
+K1 small_obstacles_range3_3d @50: B1 paired median ratio to published = 1.937 over 17 pairs -> <= 2.0 (triggers)
+K1: 2/4 maps trigger (needs >= 3) -> K1 does not fire
+K2 offices_range1 @100: B0-solved 20 (B1/B2 missing or failed check on 0); median cut (B1-B2)/B1 = 0.670 [min 0.363, max 0.863] -> >= 0.30
+K2 parallel_range4 @100: B0-solved 15 (B1/B2 missing or failed check on 0); median cut (B1-B2)/B1 = 0.967 [min 0.191, max 0.976] -> >= 0.30
+K2 pyramid_range3_3d @100: B0-solved 20 (B1/B2 missing or failed check on 0); median cut (B1-B2)/B1 = 0.973 [min 0.966, max 0.981] -> >= 0.30
+K2 small_obstacles_range3_3d @100: B0-solved 20 (B1/B2 missing or failed check on 0); median cut (B1-B2)/B1 = 0.962 [min 0.941, max 0.979] -> >= 0.30
+K2: 0/4 maps below 0.30 (fires at >= 2) -> K2 does not fire
+PASS-cond offices_range1 @50: pairs 20, B2 median ratio 0.351 vs 0.7 x B1 median ratio 0.885 (B1 1.264) -> met
+PASS-cond parallel_range4 @50: pairs 13, B2 median ratio 0.268 vs 0.7 x B1 median ratio 3.353 (B1 4.789) -> met
+PASS-cond pyramid_range3_3d @50: pairs 20, B2 median ratio 0.189 vs 0.7 x B1 median ratio 2.145 (B1 3.065) -> met
+PASS-cond small_obstacles_range3_3d @50: pairs 17, B2 median ratio 0.163 vs 0.7 x B1 median ratio 1.356 (B1 1.937) -> met
+PASS condition: 4/4 maps (needs >= 3)
+VERDICT: PASS
+
+Sensitivity: verdict with published = longest_path - 1: PASS
+
+=== Extra reports ===
+offices_range1: B2/published paired median @50 = 0.351 (20 pairs); B2/LB median @100 = 13.61 (20 solved); @100 B2/published paired median = 0.538 (1 pairs)
+parallel_range4: B2/published paired median @50 = 0.266 (13 pairs); B2/LB median @100 = 1.38 (15 solved); @100 B2/published paired median = 0.194 (7 pairs)
+pyramid_range3_3d: B2/published paired median @50 = 0.188 (20 pairs); B2/LB median @100 = 1.26 (20 solved); @100 B2/published paired median = 0.183 (15 pairs)
+small_obstacles_range3_3d: B2/published paired median @50 = 0.163 (17 pairs); B2/LB median @100 = 1.08 (20 solved); @100 B2/published paired median = 0.263 (1 pairs)
+B2 activity offices_range1 n=50: median windows 1485.0, median splices 36.5, median PIBT step calls 334417.5
+B2 activity offices_range1 n=100: median windows 357.5, median splices 79.5, median PIBT step calls 79125.5
+B2 activity parallel_range4 n=50: median windows 23286, median splices 42, median PIBT step calls 1401206
+B2 activity parallel_range4 n=100: median windows 1215, median splices 122, median PIBT step calls 163956
+B2 activity pyramid_range3_3d n=50: median windows 21806.5, median splices 23.0, median PIBT step calls 513475.5
+B2 activity pyramid_range3_3d n=100: median windows 2158.5, median splices 62.0, median PIBT step calls 124206.5
+B2 activity small_obstacles_range3_3d n=50: median windows 200718930, median splices 23, median PIBT step calls 8262
+B2 activity small_obstacles_range3_3d n=100: median windows 119511811.5, median splices 60.0, median PIBT step calls 8535.5

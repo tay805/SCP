@@ -1,0 +1,4 @@
+offices_range1              both solved 26: median ours/log longest_path 1.00 (min 0.18, max 6.94); median our CPU 11.4 s vs median logged time 11.0
+parallel_range4             both solved 27: median ours/log longest_path 1.09 (min 0.16, max 5.79); median our CPU 28.8 s vs median logged time 11.0
+pyramid_range3_3d           both solved 25: median ours/log longest_path 1.50 (min 0.36, max 7.00); median our CPU 28.1 s vs median logged time 12.1
+small_obstacles_range3_3d   both solved 9: median ours/log longest_path 1.18 (min 0.87, max 6.24); median our CPU 92.2 s vs median logged time 23.6

@@ -1,0 +1,8 @@
+calibration B0: identical to SHORTEN run 1, different 0 [], no SHORTEN counterpart 0
+calibration B1: identical to SHORTEN run 1, different 0 [], no SHORTEN counterpart 0
+D1 B0: identical to SHORTEN run 146, different 1 ['small_obstacles_range3_3d_agents50_6_B0.txt.gz'], no SHORTEN counterpart 0
+D1 B1: identical to SHORTEN run 142, different 5 ['small_obstacles_range3_3d_agents100_0_B1.txt.gz', 'small_obstacles_range3_3d_agents100_8_B1.txt.gz', 'small_obstacles_range3_3d_agents50_13_B1.txt.gz', 'small_obstacles_range3_3d_agents50_18_B1.txt.gz', 'small_obstacles_range3_3d_agents50_6_B1.txt.gz'], no SHORTEN counterpart 0
+D2 B0: identical to SHORTEN run 146, different 1 ['small_obstacles_range3_3d_agents50_6_B0.txt.gz'], no SHORTEN counterpart 0
+D2 B1: identical to SHORTEN run 142, different 5 ['small_obstacles_range3_3d_agents100_0_B1.txt.gz', 'small_obstacles_range3_3d_agents100_8_B1.txt.gz', 'small_obstacles_range3_3d_agents50_13_B1.txt.gz', 'small_obstacles_range3_3d_agents50_18_B1.txt.gz', 'small_obstacles_range3_3d_agents50_6_B1.txt.gz'], no SHORTEN counterpart 0
+S_seed0 B0: identical to SHORTEN run 146, different 1 ['small_obstacles_range3_3d_agents50_6_B0.txt.gz'], no SHORTEN counterpart 0
+S_seed0 B1: identical to SHORTEN run 142, different 5 ['small_obstacles_range3_3d_agents100_0_B1.txt.gz', 'small_obstacles_range3_3d_agents100_8_B1.txt.gz', 'small_obstacles_range3_3d_agents50_13_B1.txt.gz', 'small_obstacles_range3_3d_agents50_18_B1.txt.gz', 'small_obstacles_range3_3d_agents50_6_B1.txt.gz'], no SHORTEN counterpart 0

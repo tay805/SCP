@@ -1,0 +1,17 @@
+The Meson build system
+Version: 1.12.1
+Source dir: <SCP_ROOT>/matched/build_meson_srccopy
+Build dir: <SCP_ROOT>/matched/build_meson
+Build type: native build
+Project name: cmapf
+Project version: undefined
+C++ compiler for the host machine: c++ (clang 17.0.0 "Apple clang version 17.0.0 (clang-1700.6.4.2)")
+C++ linker for the host machine: c++ ld64 1230.1
+
+build_meson_srccopy/meson.build:2:0: ERROR: Unknown linker(s): [['llvm-ar-17'], ['llvm-ar'], ['ar'], ['gar']]
+The following exception(s) were encountered:
+Running `llvm-ar-17 --version` gave "[Errno 2] No such file or directory: 'llvm-ar-17'"
+Running `llvm-ar --version` gave "[Errno 2] No such file or directory: 'llvm-ar'"
+Running `gar --version` gave "[Errno 2] No such file or directory: 'gar'"
+
+A full log can be found at <SCP_ROOT>/matched/build_meson/meson-logs/meson-log.txt

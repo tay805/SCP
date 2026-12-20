@@ -1,0 +1,18 @@
+FAST arm F freeze record, written 2026-12-17 23:03:08 IST BEFORE any test run (no out/fast_test* file exists at this time).
+
+Binary used for every test run: experiments/explore/shorten/fast_frozen (built: clang++ -O2 -Wformat -std=c++17 -o fast_frozen fast_frozen.cpp)
+Command per instance (via run_fast.py, binary=fast_frozen, no F parameters passed, frozen defaults compiled in):
+  fast_frozen 0 30 0 20 <plan prefix> 600   (B0: r3.cpp mode 0, 30 s, seed 0; F: seed 0, 600 s CPU cap for F incl. all-pairs table and clean-up)
+
+Frozen F settings (as printed by the binary):
+"params":"J0=100000 Jmax=100000 Jmin=8 slackMin=4 slackFrac=1.000 callsPerStep=10 maxStall=2 treeCap=5000 clean=1 retime=1 rtW0=0 rtWmin=16 jump=1 rnd=1 rtEvery=50 wp=3 p2wp=2 p2switch=0.250 jumpFrac=0.100 p2sel=0 p2maxw=64 p2bud=3"
+
+sha256:
+2073e0b9027f4117283a907b8b521a5471895e1109d80aa25d3a75d2c29ab001  fast_frozen.cpp
+a8c652edca417920b12ef9e0d36fed425aa44c2929acb3483c957437d822064f  fast_f_frozen.inc
+9f0e2b02d5cade99ca8f62354e95c9ee41f197d98304f6ef0c6de42f2b54a800  fast_frozen
+489d0ee6c8fbf315ae673e7f94e2594c2375d2538923a7b51ab02516d7ee4226  run_fast.py
+54b7e8ca3447ca014abae460032707d1bb7237934fb9b29c6d761fc209fbd52b  analyze_fast.py
+18bb294296617b8efe0ee6193792c7a6aa20d90e32d0f1524335e68d70a55f4b  val_plans.py
+
+Test set: sizes 200, 300 (F1, F2) and 100 (F3), maps offices_range1, parallel_range4, pyramid_range3_3d, small_obstacles_range3_3d, instances 0-19, seed 0, run once. Development runs: out/fast_dev_* (sizes 125, 175, 250 only).

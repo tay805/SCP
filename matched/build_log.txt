@@ -1,0 +1,12 @@
+== build_O2_patched: clang++ -std=c++17 -O2
+clang++: error: couldn't create cache file '<TMPDIR>/xcrun_db-VEeiuBBp' (errno=Operation not permitted)
+clang++: error: couldn't create cache file '<TMPDIR>/xcrun_db-ZQXK1zC2' (errno=Operation not permitted)
+06d140d654aa574eae37e2474b4b4fe9aa7fb2f54de6116f53150b69ead32000  <SCP_ROOT>/matched/build_O2_patched/rcmapf_solver
+== build_O2_orig: clang++ -std=c++17 -O2
+clang++: error: couldn't create cache file '<TMPDIR>/xcrun_db-AdobIBUe' (errno=Operation not permitted)
+clang++: error: couldn't create cache file '<TMPDIR>/xcrun_db-GrtjgwXU' (errno=Operation not permitted)
+26821b4e789edad76354acdd139a5045ef7b5aaffed334f91b47453f6c5339b9  <SCP_ROOT>/matched/build_O2_orig/rcmapf_solver
+== build_default_orig: clang++ -std=c++17 -Og -g
+clang++: error: couldn't create cache file '<TMPDIR>/xcrun_db-myRdJufw' (errno=Operation not permitted)
+clang++: error: couldn't create cache file '<TMPDIR>/xcrun_db-0yhqfSxG' (errno=Operation not permitted)
+c288fedfd683f9fff2376f6f8fd14df353440a6b6e9ce402d2662708d2633e71  <SCP_ROOT>/matched/build_default_orig/rcmapf_solver

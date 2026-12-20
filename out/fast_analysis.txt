@@ -1,0 +1,52 @@
+[test] instance-runs with no program output in fast_test.jsonl: []; replaced by 0 rows from fast_test_rerun.jsonl
+binaries used in test rows: ['fast_frozen'] | F params: ['']
+solved plans failing the in-program checker: []
+B0-solved instances without a checked F plan: []
+
+=== Tables (test set, seed 0): per map: attempted, B0 solved, median B0 makespan, median F makespan, median LB, median F/LB, median cut (B0-F)/B0, F CPU s median/max, F stop reasons, paired F/published ===
+offices_range1              n=100: att 20 B0 solved 20 | B0 mk 2636.0 F mk 332.0 LB 56.5 | F/LB 5.16 | cut 0.872 | cpu 600/601 | stops {'cap': 20} | F/pub 0.132 (1 pairs)
+parallel_range4             n=100: att 20 B0 solved 15 | B0 mk 4716 F mk 72 LB 58 | F/LB 1.18 | cut 0.985 | cpu 600/600 | stops {'cap': 11, 'atLB': 3, 'tight': 1} | F/pub 0.186 (7 pairs)
+pyramid_range3_3d           n=100: att 20 B0 solved 20 | B0 mk 3453.5 F mk 36.0 LB 33.0 | F/LB 1.10 | cut 0.989 | cpu 600/600 | stops {'cap': 14, 'tight': 2, 'atLB': 4} | F/pub 0.157 (15 pairs)
+small_obstacles_range3_3d   n=100: att 20 B0 solved 20 | B0 mk 4399.5 F mk 52.0 LB 49.5 | F/LB 1.00 | cut 0.989 | cpu 3/600 | stops {'atLB': 12, 'cap': 5, 'tight': 3} | F/pub 0.263 (1 pairs)
+offices_range1              n=200: att 20 B0 solved 20 | B0 mk 7049.0 F mk 738.0 LB 59.0 | F/LB 11.81 | cut 0.891 | cpu 600/601 | stops {'cap': 20} | F/pub nan (0 pairs)
+parallel_range4             n=200: att 20 B0 solved 12 | B0 mk 13448.0 F mk 166.0 LB 63.0 | F/LB 2.72 | cut 0.987 | cpu 600/600 | stops {'cap': 12} | F/pub nan (0 pairs)
+pyramid_range3_3d           n=200: att 20 B0 solved 18 | B0 mk 7401.5 F mk 42.0 LB 34.0 | F/LB 1.23 | cut 0.994 | cpu 600/600 | stops {'cap': 18} | F/pub nan (0 pairs)
+small_obstacles_range3_3d   n=200: att 20 B0 solved 20 | B0 mk 10481.5 F mk 61.0 LB 55.5 | F/LB 1.01 | cut 0.994 | cpu 35/600 | stops {'atLB': 10, 'cap': 6, 'tight': 4} | F/pub nan (0 pairs)
+offices_range1              n=300: att 20 B0 solved 20 | B0 mk 12898.0 F mk 5429.0 LB 69.5 | F/LB 71.68 | cut 0.585 | cpu 600/601 | stops {'cap': 20} | F/pub nan (0 pairs)
+parallel_range4             n=300: att 20 B0 solved  9 | B0 mk 23291 F mk 947 LB 69 | F/LB 13.25 | cut 0.963 | cpu 600/600 | stops {'cap': 9} | F/pub nan (0 pairs)
+pyramid_range3_3d           n=300: att 20 B0 solved  0 | B0 mk nan F mk nan LB nan | F/LB nan | cut nan | cpu nan/nan | stops {} | F/pub nan (0 pairs)
+small_obstacles_range3_3d   n=300: att 20 B0 solved 20 | B0 mk 17114.5 F mk 76.5 LB 65.5 | F/LB 1.03 | cut 0.996 | cpu 262/601 | stops {'cap': 9, 'atLB': 9, 'tight': 2} | F/pub nan (0 pairs)
+
+=== F1 (200 robots): on >= 3 of 4 maps, F median makespan/LB <= 3.0 over instances solved by B0 (>= 10 solved) ===
+F1 offices_range1: B0 solved 20, F median/LB 11.81 -> not met
+F1 parallel_range4: B0 solved 12, F median/LB 2.72 -> met
+F1 pyramid_range3_3d: B0 solved 18, F median/LB 1.23 -> met
+F1 small_obstacles_range3_3d: B0 solved 20, F median/LB 1.01 -> met
+F1: 3/4 -> HOLDS
+
+=== F2 (300 robots): on >= 2 of the maps where B0 solves >= 5, F median/LB <= 3.0 ===
+F2 offices_range1: B0 solved 20, F median/LB 71.68 -> not met
+F2 parallel_range4: B0 solved 9, F median/LB 13.25 -> not met
+F2 pyramid_range3_3d: B0 solved 0 (< 5, not eligible)
+F2 small_obstacles_range3_3d: B0 solved 20, F median/LB 1.03 -> met
+F2: 1 of 3 eligible maps -> FAILS
+
+=== F3 (no harm at 100): every map, F median/LB <= 1.2 x B2 value from ROBUST part D ===
+F3 offices_range1: F median/LB 5.156 vs 1.2 x 6.93 = 8.316 (protocol value; recomputed from robust_D1: 6.933) -> met
+F3 parallel_range4: F median/LB 1.175 vs 1.2 x 1.38 = 1.656 (protocol value; recomputed from robust_D1: 1.381) -> met
+F3 pyramid_range3_3d: F median/LB 1.095 vs 1.2 x 1.26 = 1.512 (protocol value; recomputed from robust_D1: 1.265) -> met
+F3 small_obstacles_range3_3d: F median/LB 1.000 vs 1.2 x 1.08 = 1.296 (protocol value; recomputed from robust_D1: 1.080) -> met
+F3: 4/4 -> HOLDS
+
+VERDICT: FAIL (F2)
+
+=== Report only: comparison with ROBUST part L B2 (same instances, seed 0, 600 s cap) ===
+[robust L] instance-runs with no program output in robust_L.jsonl: [('small_obstacles_range3_3d', 200, 12), ('small_obstacles_range3_3d', 200, 13)]; replaced by 6 rows from robust_L_rerun.jsonl
+offices_range1              n=200: common 20 (same B0 makespan in 20); median B2/LB 70.63 vs F/LB 11.81; F shorter in 20, equal 0
+parallel_range4             n=200: common 12 (same B0 makespan in 12); median B2/LB 123.21 vs F/LB 2.72; F shorter in 12, equal 0
+pyramid_range3_3d           n=200: common 18 (same B0 makespan in 18); median B2/LB 1.43 vs F/LB 1.23; F shorter in 16, equal 0
+small_obstacles_range3_3d   n=200: common 20 (same B0 makespan in 18); median B2/LB 1.11 vs F/LB 1.01; F shorter in 16, equal 2
+offices_range1              n=300: common 20 (same B0 makespan in 20); median B2/LB 173.83 vs F/LB 71.68; F shorter in 20, equal 0
+parallel_range4             n=300: common 9 (same B0 makespan in 9); median B2/LB 238.93 vs F/LB 13.25; F shorter in 9, equal 0
+pyramid_range3_3d           n=300: common 0 (same B0 makespan in 0); median B2/LB nan vs F/LB nan; F shorter in 0, equal 0
+small_obstacles_range3_3d   n=300: common 20 (same B0 makespan in 20); median B2/LB 164.30 vs F/LB 1.03; F shorter in 20, equal 0

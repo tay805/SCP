@@ -1,0 +1,8 @@
+{
+ "pibt_calls": 291301,
+ "b2_cpu_s": 60.19,
+ "rate_calls_per_cpu_s": 4839.690978567869,
+ "60x_rate": 290381.4587140721,
+ "budget": 290000,
+ "note": "measured once, single process (nothing else running), before any D run"
+}

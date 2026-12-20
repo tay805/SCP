@@ -1,0 +1,4 @@
+host macOS-26.0.1-arm64-arm-64bit arm workers 1
+host macOS-26.0.1-arm64-arm-64bit arm workers 1
+small_obstacles_range3_3d_agents200_13 [('B0', 8163, 'ok'), ('B1', 3905, 'ok'), ('B2', 51, 'ok')]
+small_obstacles_range3_3d_agents200_12 [('B0', 10078, 'ok'), ('B1', 3801, 'ok'), ('B2', 57, 'ok')]
